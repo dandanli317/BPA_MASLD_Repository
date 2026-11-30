@@ -1,0 +1,48 @@
+;
+;  em.mdp  --  Energy Minimization parameters
+;  Integrator: Steepest Descent
+;  Max steps : 50000
+;  Force field: CHARMM36
+;
+
+integrator  = steep         ; Steepest descent minimization
+emtol       = 1000.0        ; Stop minimization when max force < 1000 kJ/mol/nm
+emstep      = 0.01          ; Energy step size (nm)
+nsteps      = 50000         ; Maximum number of steps
+
+nstlist         = 10        ; Update neighbor list every 10 steps
+cutoff-scheme   = Verlet    ; Buffered neighbor searching
+ns_type         = grid      ; Method to determine neighbor list
+rcoulomb        = 1.2       ; Short-range electrostatic cutoff (nm)
+rvdw            = 1.2       ; Van der Waals cutoff (nm)
+pbc             = xyz       ; Periodic boundary conditions in all dimensions
+
+; CHARMM36 specific settings
+coulombtype     = PME       ; Particle Mesh Ewald for electrostatics
+rcoulomb-switch = 1.0       ; Switch distance for Coulomb interactions (nm)
+rvdw-switch     = 1.0       ; Switch distance for LJ interactions (nm)
+vdwtype         = PME       ; PME for LJ (CHARMM36 recommended)
+rcoulomb        = 1.2       ; Real-space Coulomb cutoff (nm)
+rvdw            = 1.2       ; Real-space LJ cutoff (nm)
+
+; Temperature coupling is off for EM
+tcoupl      = No            ; No temperature coupling during EM
+
+; Pressure coupling is off for EM
+pcoupl      = No            ; No pressure coupling during EM
+
+; Constraints
+constraints     = none      ; No constraints during EM
+constraint_algorithm = Lincs
+
+; Output
+nstenergy       = 100       ; Write energy every 100 steps
+nstlog          = 100       ; Write log every 100 steps
+nstxout         = 500       ; Write coordinates every 500 steps
+nstvout         = 500       ; Write velocities every 500 steps
+
+; Dispersion correction
+DispCorr        = EnerPres  ; Dispersion correction for energy and pressure
+
+; Verlet buffer
+verlet-buffer-tolerance = 0.005

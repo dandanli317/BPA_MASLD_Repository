@@ -1,0 +1,11 @@
+Metric,Value
+Number_of_Nodes,18
+Number_of_Edges,124
+Average_Degree,13.78
+Network_Density,0.8105
+Average_Clustering_Coefficient,0.874313
+Network_Diameter,2
+Average_Path_Length,1.1895
+Number_of_Hub_Genes_Degree_ge_10,17
+Max_Degree,17
+Min_Degree,9

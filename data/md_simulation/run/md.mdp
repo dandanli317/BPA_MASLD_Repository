@@ -1,0 +1,78 @@
+;
+;  md.mdp  --  Production MD parameters
+;  Duration : 100 ns (50000000 steps)
+;  Time step: 0.002 ps (2 fs)
+;  Temperature: 300 K (Nose-Hoover)
+;  Pressure  : 1 bar (Parrinello-Rahman)
+;  Force field: CHARMM36
+;
+
+integrator  = md            ; Leap-frog integrator
+dt          = 0.002         ; Time step (ps) = 2 fs
+nsteps      = 50000000      ; 100 ns total (50000000 * 0.002 ps)
+
+; Neighbor searching
+nstlist         = 10        ; Update neighbor list every 10 steps
+cutoff-scheme   = Verlet    ; Buffered neighbor searching
+ns_type         = grid      ; Method to determine neighbor list
+
+; Electrostatics & VdW (CHARMM36)
+coulombtype     = PME       ; Particle Mesh Ewald
+rcoulomb-switch = 1.0       ; Coulomb switch distance (nm)
+rvdw-switch     = 1.0       ; LJ switch distance (nm)
+vdwtype         = PME       ; PME for LJ
+rcoulomb        = 1.2       ; Real-space Coulomb cutoff (nm)
+rvdw            = 1.2       ; Real-space LJ cutoff (nm)
+pbc             = xyz       ; Periodic boundary conditions
+fourierspacing  = 0.12      ; Grid spacing for PME (nm)
+pme_order       = 4         ; PME interpolation order
+
+; Temperature coupling (Nose-Hoover for production)
+tcoupl      = Nose-Hoover   ; Nose-Hoover thermostat
+tc-grps     = Protein Non-Protein  ; Coupling groups
+tau_t       = 1.0   1.0    ; Time constant (ps)
+ref_t       = 300.0 300.0  ; Reference temperature (K)
+
+; Pressure coupling (Parrinello-Rahman for production)
+pcoupl      = Parrinello-Rahman  ; Pressure coupling
+pcoupltype  = isotropic         ; Isotropic coupling
+tau_p       = 5.0               ; Time constant for pressure coupling (ps)
+ref_p       = 1.0               ; Reference pressure (bar)
+compressibility = 4.5e-5        ; Compressibility of water (bar^-1)
+refcoord_scaling = com           ; Scale reference coordinates with COM
+
+; Constraints
+constraints     = h-bonds   ; Constrain bonds involving hydrogen
+constraint_algorithm = Lincs
+lincs_iter      = 1         ; Number of iterations for LINCS
+lincs_order     = 4         ; Order of LINCS expansion
+
+; Output frequency
+nstenergy       = 5000      ; Write energy every 10 ps
+nstlog          = 5000      ; Write log every 10 ps
+nstxout-compressed = 50000  ; Write compressed coordinates every 100 ps
+nstvout         = 0         ; Do not write velocities
+nstfout         = 0         ; Do not write forces
+nstcalcenergy   = 100       ; Calculate energy every 100 steps
+nstcommout      = 5000      ; Write COM every 10 ps
+
+; Dispersion correction
+DispCorr        = EnerPres  ; Dispersion correction for energy and pressure
+
+; Verlet buffer
+verlet-buffer-tolerance = 0.005
+
+; COM motion removal
+comm-mode        = Linear   ; Remove linear COM motion
+comm-grps        = System   ; Remove COM of entire system
+nstcomm          = 100      ; Frequency of COM removal
+
+; Pull code (optional, for umbrella sampling)
+; pull            = yes
+; pull-ngroups    = 1
+; pull-group1-name = Ligand
+; pull-coord1-type = umbrella
+; pull-coord1-geometry = distance
+; pull-coord1-dim   = Y Y Y
+; pull-coord1-groups = 1 0
+; pull-coord1-k     = 1000

@@ -1,0 +1,3 @@
+Module,Ligand,Receptor,Best_Affinity_kcal_mol,Binding_Constant_uM,Literature_Value_kcal_mol,Structure_Source,Resolution_pLDDT,Search_Center_X,Search_Center_Y,Search_Center_Z,Box_Size,Exhaustiveness,Num_Poses,Notes
+4,BPA,PPARG,-6.042,36.5,-6.8,PDB 2PRG,2.3A,54.7,-21.0,30.5,20,32,9,Co-crystallized BRL ligand center used
+5,Propionate,FFAR2,-3.118,7240,N/A,AlphaFold O15552,88.5pLDDT,6.2,-1.2,-12.9,20,32,9,Key residues Y90 W174 R180 R255 used

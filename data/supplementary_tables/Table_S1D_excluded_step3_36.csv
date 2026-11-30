@@ -1,0 +1,37 @@
+﻿Gene Symbol,BPA Evidence (CTD),MASLD Evidence (CTD),Selection Status,Exclusion Step,Exclusion Criterion,Notes
+AHR,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,Broadly expressed xenobiotic sensor; not liver-specific
+ESR1,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,Estrogen receptor; systemic endocrine function
+NR5A2,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,"LRH-1; expressed in pancreas, intestine, ovary"
+PRKCA,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,PKCα; ubiquitous signaling kinase
+PRKCD,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,PKCδ; ubiquitous signaling kinase
+PRKCE,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,PKCε; ubiquitous signaling kinase
+PTEN,✓,✓,Excluded,Step 3,(a) non-hepatic specificity,Tumor suppressor; ubiquitous expression
+CAT,✓,✓,Excluded,Step 3,(b) functional redundancy,Catalase; redundant with SOD2/GPX in antioxidant defense
+CYP2E1,✓,✓,Excluded,Step 3,(b) functional redundancy,Redundant with other CYP450 isoforms in oxidative stress
+FGF21,✓,✓,Excluded,Step 3,(b) functional redundancy,Redundant with ADIPOQ in metabolic regulation
+INS,✓,✓,Excluded,Step 3,(b) functional redundancy,Insulin; redundant with AKT1 in insulin signaling pathway
+LEP,✓,✓,Excluded,Step 3,(b) functional redundancy,Leptin; redundant with ADIPOQ as adipokine
+NR1H4,✓,✓,Excluded,Step 3,(b) functional redundancy,FXR; redundant with PPARA in bile acid/lipid metabolism
+PPARD,✓,✓,Excluded,Step 3,(b) functional redundancy,PPARδ; redundant with PPARA/PPARG
+SIRT1,✓,✓,Excluded,Step 3,(b) functional redundancy,Sirtuin 1; redundant with NFE2L2 in oxidative stress
+CPT1A,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Fatty acid oxidation; limited direct MASLD mechanism
+FAS,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Fas cell surface death receptor; limited MASLD specificity
+IKBKG,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,NEMO; NF-κB regulator; limited hepatocyte-specific data
+IL1A,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,IL-1α; limited NASH-specific mechanistic data
+IL4,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Th2 cytokine; limited role in MASLD pathogenesis
+KLB,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,β-Klotho; FGF21 co-receptor; limited direct mechanism
+MMP1,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Collagenase; fibrosis marker; limited MASLD mechanism
+MTTP,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,VLDL assembly; limited direct MASLD mechanistic data
+NLRP3,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Inflammasome; emerging but limited NASH-specific data
+NQO1,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Detoxification enzyme; redundant with NFE2L2 pathway
+PDK4,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Pyruvate dehydrogenase kinase; limited MASLD data
+SCARB1,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,SR-BI; HDL receptor; limited direct MASLD mechanism
+TGFB1,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,TGF-β; fibrosis driver; limited steatosis mechanism
+TNFRSF1B,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,TNFR2; redundant with TNF signaling
+TRIB3,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,Pseudokinase; limited direct MASLD mechanism
+VLDLR,✓,✓,Excluded,Step 3,(c) insufficient MASLD evidence,VLDL receptor; limited hepatic MASLD data
+IL1RN,✓,✓,Excluded,Step 3,(d) primary disease outside MASLD,IL-1 receptor antagonist; primarily autoimmune disease
+JAK2,✓,✓,Excluded,Step 3,(d) primary disease outside MASLD,Primary association with myeloproliferative neoplasms
+LIF,✓,✓,Excluded,Step 3,(d) primary disease outside MASLD,Leukemia inhibitory factor; primarily stem cell biology
+PEMT,✓,✓,Excluded,Step 3,(d) primary disease outside MASLD,Phosphatidylethanolamine methyltransferase; choline metabolism
+PRKACA,✓,✓,Excluded,Step 3,(d) primary disease outside MASLD,PKA catalytic subunit; primarily endocrine disorders

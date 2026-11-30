@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BPA-PPARG 结合模式分析 - PLIP + ProLIF</title>
+<style>
+:root {
+  --bg: #f8f9fa;
+  --bg2: #ffffff;
+  --ink: #1a1a2e;
+  --muted: #6c757d;
+  --rule: #dee2e6;
+  --accent: #2563eb;
+  --accent2: #059669;
+  --hbg: #f0f7ff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.7; padding: 2rem; }
+.container { max-width: 960px; margin: 0 auto; }
+h1 { font-size: 1.8rem; color: var(--accent); margin-bottom: 0.5rem; }
+h2 { font-size: 1.3rem; color: var(--ink); margin: 2rem 0 1rem; padding-bottom: 0.4rem; border-bottom: 2px solid var(--accent); }
+h3 { font-size: 1.1rem; color: var(--ink); margin: 1.5rem 0 0.8rem; }
+.subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 2rem; }
+.card { background: var(--bg2); border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.08); border: 1px solid var(--rule); }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.9rem; }
+th { background: var(--accent); color: #fff; padding: 0.6rem 0.8rem; text-align: left; font-weight: 600; }
+td { padding: 0.5rem 0.8rem; border-bottom: 1px solid var(--rule); }
+tr:nth-child(even) td { background: #fafbfc; }
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.8rem; font-weight: 600; }
+.badge-green { background: #d1fae5; color: #065f46; }
+.badge-yellow { background: #fef3c7; color: #92400e; }
+.badge-red { background: #fee2e2; color: #991b1b; }
+.badge-blue { background: #dbeafe; color: #1e40af; }
+.callout { background: #fffbeb; border-left: 4px solid #f59e0b; padding: 1rem 1.5rem; margin: 1rem 0; border-radius: 0 8px 8px 0; }
+.callout-info { background: #f0f7ff; border-left-color: var(--accent); }
+.callout-success { background: #ecfdf5; border-left-color: var(--accent2); }
+.interaction-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0; }
+.interaction-item { background: var(--hbg); padding: 1rem; border-radius: 6px; border: 1px solid #dbeafe; }
+.interaction-item .label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; }
+.interaction-item .value { font-size: 1.5rem; font-weight: 700; color: var(--accent); }
+.interaction-item .detail { font-size: 0.85rem; color: var(--muted); margin-top: 0.25rem; }
+.pocket-map { font-family: 'Courier New', monospace; font-size: 0.8rem; line-height: 1.4; white-space: pre; background: #1a1a2e; color: #e2e8f0; padding: 1rem; border-radius: 6px; overflow-x: auto; }
+.highlight { font-weight: 600; color: var(--accent); }
+.warning { font-weight: 600; color: #d97706; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>BPA-PPARG 结合模式分析</h1>
+<p class="subtitle">PLIP v3.0.0 + ProLIF (RDKit) 联合分析 | 2026-07-16 | 对接软件: AutoDock Vina v1.2.3</p>
+
+<!-- Key Metrics -->
+<div class="interaction-grid">
+  <div class="interaction-item">
+    <div class="label">Vina 结合能</div>
+    <div class="value">-6.04 kcal/mol</div>
+    <div class="detail">-25.3 kJ/mol | exhaustiveness=32</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">氢键 (PLIP)</div>
+    <div class="value">2</div>
+    <div class="detail">THR447 (1.96Å) + GLU448 (3.40Å)</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">π-π堆积</div>
+    <div class="value">0</div>
+    <div class="detail">HIE449 9.2Å, TYR477 9.6Å (均>7Å阈值)</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">疏水接触</div>
+    <div class="value">0</div>
+    <div class="detail">最近疏水残基 LEU452 (9.1Å)</div>
+  </div>
+</div>
+
+<!-- PLIP Results -->
+<div class="card">
+<h2>一、PLIP 氢键分析</h2>
+<table>
+  <tr>
+    <th>蛋白残基</th>
+    <th>原始编号</th>
+    <th>类型</th>
+    <th>H-A距离</th>
+    <th>D-A距离</th>
+    <th>角度</th>
+    <th>强度</th>
+  </tr>
+  <tr>
+    <td>THR 241</td>
+    <td>THR 447</td>
+    <td>侧链 OG1</td>
+    <td>1.96 Å</td>
+    <td>2.81 Å</td>
+    <td>149.5°</td>
+    <td><span class="badge badge-green">强</span></td>
+  </tr>
+  <tr>
+    <td>GLU 242</td>
+    <td>GLU 448</td>
+    <td>主链 N</td>
+    <td>3.40 Å</td>
+    <td>3.80 Å</td>
+    <td>106.9°</td>
+    <td><span class="badge badge-yellow">弱</span></td>
+  </tr>
+</table>
+<p style="margin-top:0.8rem;color:var(--muted);font-size:0.85rem;">
+BPA的羟基氧原子(O3)同时与THR447侧链OG1和GLU448主链N形成氢键。THR447的氢键具有理想的几何参数（距离<2.0Å, 角度>120°），属于经典强氢键；GLU448的氢键较弱（距离3.4Å, 角度<120°）。
+</p>
+</div>
+
+<!-- ProLIF Results -->
+<div class="card">
+<h2>二、ProLIF 相互作用指纹</h2>
+<table>
+  <tr><th>相互作用类型</th><th>检测结果</th><th>评价</th></tr>
+  <tr><td>VdWContact</td><td>BPA ↔ GLN444 (复合物编号238)</td><td><span class="badge badge-blue">1个接触</span></td></tr>
+  <tr><td>HBDonor</td><td>未检测到</td><td><span class="badge badge-red">-</span></td></tr>
+  <tr><td>HBAcceptor</td><td>未检测到</td><td><span class="badge badge-red">-</span></td></tr>
+  <tr><td>Hydrophobic</td><td>未检测到</td><td><span class="badge badge-red">-</span></td></tr>
+  <tr><td>PiStacking</td><td>未检测到</td><td><span class="badge badge-red">-</span></td></tr>
+  <tr><td>PiCation</td><td>未检测到</td><td><span class="badge badge-red">-</span></td></tr>
+</table>
+<div class="callout callout-info">
+<strong>PLIP vs ProLIF 差异说明</strong>：PLIP使用几何标准（距离+角度）检测氢键，灵敏度更高；ProLIF使用RDKit的SMARTS模式匹配，更为保守。在文献报道中，PLIP的结果更常用。
+</div>
+</div>
+
+<!-- Binding Pocket -->
+<div class="card">
+<h2>三、结合口袋特征</h2>
+<p>BPA centroid: <strong>(52.9, -22.9, 35.2)</strong> — 位于 PPARG <strong>H11螺旋亚口袋</strong>（残基438-458）</p>
+
+<h3>12Å 范围内残基分布</h3>
+<table>
+  <tr><th>距离</th><th>残基数</th><th>残基（复合物编号 → 原始2PRG编号）</th></tr>
+  <tr><td>0-5Å</td><td>1</td><td><span class="highlight">GLN245 → GLN451</span></td></tr>
+  <tr><td>5-8Å</td><td>3</td><td>GLN238→GLN444, GLU242→GLU448, THR241→THR447</td></tr>
+  <tr><td>8-10Å</td><td>6</td><td>LEU246→LEU452, <strong>HIE243→HIE449★</strong>, <strong>TYR271→TYR477★</strong>, VAL244→VAL450, ILE239→ILE445, ARG237→ARG443</td></tr>
+  <tr><td>10-12Å</td><td>8</td><td>VAL240→VAL446, VAL249→VAL455, PRO160→PRO366, GLN248→GLN454, LEU247→LEU453, ASP235→ASP441, THR234→THR440, LYS252→LYS458</td></tr>
+</table>
+<p style="margin-top:0.8rem;font-size:0.85rem;">★ = 芳香残基。HIE449 (His449) 和 TYR477 (Tyr473) 是PPARG经典配体结合腔的关键残基，但距BPA超过9Å，无法形成π-π堆积。</p>
+
+<h3>口袋组成</h3>
+<div class="interaction-grid">
+  <div class="interaction-item">
+    <div class="label">极性残基</div>
+    <div class="value">9</div>
+    <div class="detail">GLNx3, GLU, THR, ARG, ASP, LYS, THR</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">疏水残基</div>
+    <div class="value">7</div>
+    <div class="detail">LEUx3, VALx3, ILE, PRO</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">芳香残基 (12Å内)</div>
+    <div class="value">2</div>
+    <div class="detail">HIE449 (9.2Å), TYR477 (9.6Å)</div>
+  </div>
+  <div class="interaction-item">
+    <div class="label">口袋类型</div>
+    <div class="value">偏极性</div>
+    <div class="detail">H11螺旋表面亚口袋</div>
+  </div>
+</div>
+</div>
+
+<!-- Comparison with Literature -->
+<div class="card">
+<h2>四、与文献对比</h2>
+<table>
+  <tr><th>参数</th><th>本研究 (Vina + PLIP/ProLIF)</th><th>文献 (Useini et al. 2024)</th></tr>
+  <tr><td>结合能</td><td>-6.0 kcal/mol (-25.1 kJ/mol)</td><td>-28.4 ± 2.1 kJ/mol</td></tr>
+  <tr><td>氢键数</td><td>2 (THR447, GLU448)</td><td>未详细报道</td></tr>
+  <tr><td>π-π堆积</td><td>无</td><td>可能涉及HIS449, TYR473</td></tr>
+  <tr><td>疏水接触</td><td>无</td><td>可能涉及苯环</td></tr>
+  <tr><td>结合位点</td><td>H11亚口袋</td><td>经典PPARG配体结合腔</td></tr>
+</table>
+<div class="callout callout-success">
+<strong>结论</strong>：本研究Vina对接将BPA置于PPARG H11螺旋表面亚口袋，主要由2个氢键驱动结合。文献报道的BPA可能结合于PPARG中央Y形配体结合腔，涉及更多疏水和π-π相互作用。差异可能源于：(1) 对接网格位置偏向H11区域；(2) Vina不处理受体柔性；(3) 文献中可能使用了不同的PPARG构象。
+</div>
+</div>
+
+<!-- Methodological Assessment -->
+<div class="card">
+<h2>五、方法学评估</h2>
+<table>
+  <tr><th>工具</th><th>方法</th><th>灵敏度</th><th>适用场景</th></tr>
+  <tr><td>PLIP v3.0.0</td><td>几何标准（距离+角度）</td><td><span class="badge badge-green">高</span></td><td>文献报道、结构生物学</td></tr>
+  <tr><td>ProLIF</td><td>RDKit SMARTS模式匹配</td><td><span class="badge badge-yellow">中</span></td><td>高通量筛选、虚拟筛选</td></tr>
+  <tr><td>AutoDock Vina</td><td>经验打分函数</td><td><span class="badge badge-green">标准</span></td><td>分子对接、虚拟筛选</td></tr>
+</table>
+<div class="callout" style="margin-top:1rem;">
+<strong>局限性与建议</strong>：
+<ol style="padding-left:1.5rem;margin-top:0.5rem;">
+  <li>扩大对接搜索范围：将grid center移至PPARG中央配体结合腔（约X=50, Y=-30, Z=30），使用30×30×30Å搜索盒</li>
+  <li>MD验证：对对接pose进行50-100ns MD模拟，检查BPA结合稳定性</li>
+  <li>MM-PBSA/GBSA：对MD轨迹进行结合自由能计算，获得更准确的亲和力</li>
+  <li>PLIP重分析：MD平衡后对代表性构象重新进行PLIP分析</li>
+</ol>
+</div>
+</div>
+
+<!-- Output Files -->
+<div class="card">
+<h2>六、输出文件</h2>
+<table>
+  <tr><th>文件</th><th>说明</th></tr>
+  <tr><td>binding_mode_analysis.md</td><td>完整结合模式分析报告（Markdown）</td></tr>
+  <tr><td>bpa_pparg_plip.txt</td><td>PLIP v3.0.0 文本报告</td></tr>
+  <tr><td>bpa_pparg_plip.xml</td><td>PLIP 结构化XML数据</td></tr>
+  <tr><td>prolif_interactions.csv</td><td>ProLIF 相互作用指纹矩阵</td></tr>
+  <tr><td>complex.pdb</td><td>BPA-PPARG复合物结构（tleap构建）</td></tr>
+  <tr><td>complex_protonated.pdb</td><td>PLIP质子化后复合物结构</td></tr>
+</table>
+</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,3 @@
+Module,Ligand,Receptor,Best_Affinity_kcal_mol,Structure_Source,Resolution_pLDDT,Search_Center_X,Search_Center_Y,Search_Center_Z,Box_Size,Exhaustiveness,Num_Poses,Correction_Notes
+4,BPA,PPARG,-6.042,PDB 2PRG,2.3A,54.7,-21.0,30.5,20,32,9,Fixed search box from BRL ligand center (was 15/20/45)
+5,Propionate,FFAR2,-3.926,PDB 8G2G,2.6A,3.9,22.3,20.9,20,32,9,Fixed: exp structure + ligand center + deprotonated ligand (was -3.118 with AlphaFold)

@@ -1,0 +1,38 @@
+REMARK SMILES CC(C)(c1ccc(O)cc1)c1ccc(C(=O)O)cc1
+REMARK SMILES IDX 14 1 13 2 12 3 11 4 19 5 18 6 15 7 16 8 17 9 2 11 1 12 3 13
+REMARK SMILES IDX 4 14 5 15 10 16 6 17 9 18 7 19 8 20
+REMARK H PARENT 17 10 8 21
+ROOT
+ATOM      1  C   UNL     1       3.362   0.294  -0.817  1.00  0.00     0.059 A 
+ATOM      2  C   UNL     1       3.053  -1.048  -0.577  1.00  0.00     0.016 A 
+ATOM      3  C   UNL     1       1.837  -1.400   0.021  1.00  0.00     0.005 A 
+ATOM      4  C   UNL     1       0.900  -0.420   0.391  1.00  0.00    -0.038 A 
+ATOM      5  C   UNL     1       1.233   0.928   0.144  1.00  0.00     0.005 A 
+ATOM      6  C   UNL     1       2.447   1.283  -0.454  1.00  0.00     0.016 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  C   UNL     1       4.662   0.615  -1.453  1.00  0.00     0.335 C 
+ATOM      8  O   UNL     1       5.506  -0.192  -1.797  1.00  0.00    -0.246 OA
+BRANCH   7   9
+ATOM      9  O   UNL     1       4.848   1.935  -1.628  1.00  0.00    -0.478 OA
+ATOM     10  H   UNL     1       5.730   1.993  -2.052  1.00  0.00     0.297 HD
+ENDBRANCH   7   9
+ENDBRANCH   1   7
+BRANCH   4  11
+ATOM     11  C   UNL     1      -0.453  -0.762   1.061  1.00  0.00     0.015 C 
+ATOM     12  C   UNL     1      -0.339  -0.292   2.536  1.00  0.00     0.021 C 
+ATOM     13  C   UNL     1      -0.753  -2.283   1.121  1.00  0.00     0.021 C 
+BRANCH  11  14
+ATOM     14  C   UNL     1      -1.632  -0.116   0.292  1.00  0.00    -0.038 A 
+ATOM     15  C   UNL     1      -1.775  -0.357  -1.091  1.00  0.00     0.008 A 
+ATOM     16  C   UNL     1      -2.592   0.703   0.913  1.00  0.00     0.008 A 
+ATOM     17  C   UNL     1      -2.827   0.201  -1.820  1.00  0.00     0.046 A 
+ATOM     18  C   UNL     1      -3.647   1.263   0.183  1.00  0.00     0.046 A 
+ATOM     19  C   UNL     1      -3.755   1.007  -1.178  1.00  0.00     0.115 A 
+BRANCH  19  20
+ATOM     20  O   UNL     1      -4.767   1.533  -1.924  1.00  0.00    -0.508 OA
+ATOM     21  H   UNL     1      -5.332   2.070  -1.344  1.00  0.00     0.293 HD
+ENDBRANCH  19  20
+ENDBRANCH  11  14
+ENDBRANCH   4  11
+TORSDOF 5

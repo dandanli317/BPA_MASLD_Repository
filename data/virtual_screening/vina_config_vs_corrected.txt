@@ -1,0 +1,10 @@
+receptor = 2PRG_clean_vina.pdbqt
+center_x = 54.7
+center_y = -21.0
+center_z = 30.5
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 32
+num_modes = 3
+energy_range = 3

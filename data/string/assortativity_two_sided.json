@@ -1,0 +1,11 @@
+{
+ "observed": -0.1804083440611053,
+ "null_mean": -0.2127403687974583,
+ "null_sd": 0.020683993733672995,
+ "z": 1.5631422612412278,
+ "p_lower_tail": 0.9546,
+ "p_upper_tail": 0.0471,
+ "p_two_sided": 0.0942,
+ "iterations": 10000,
+ "switches_per_iteration": 500
+}

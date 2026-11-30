@@ -1,0 +1,20 @@
+﻿Gene Symbol,BPA Evidence (CTD),MASLD Evidence (CTD),Selection Status,Exclusion Step,Exclusion Criterion,Notes
+ACACA,✓,✓,Retained (literature),—,—,De novo lipogenesis; MASLD literature support (PMID: 28248300)
+ADIPOQ,✓,✓,Retained,—,—,Adipokine; insulin sensitization in liver
+AKT1,✓,✓,Retained (literature),—,—,Insulin signaling; literature support (PMID: 29501727)
+BCL2,✓,✓,Retained (literature),—,—,Hepatocyte apoptosis in NASH (PMID: 26484154)
+CASP3,✓,✓,Retained (literature),—,—,Effector caspase; SREBP-1 cleavage in lipoapoptosis
+CRP,✓,✓,Retained (literature),—,—,Inflammatory marker; NASH predictor (PMID: 21320472)
+FASN,✓,✓,Retained (literature),—,—,Fatty acid synthase; hepatic steatosis (PMID: 25998159)
+GCK,✓,✓,Retained (literature),—,—,Glucokinase; ChREBP activation in NAFLD (PMID: 28467987)
+IL1B,✓,✓,Retained,—,—,Pro-inflammatory cytokine; NASH pathogenesis
+IL6,✓,✓,Retained (literature),—,—,NASH severity correlation (PMID: 28545134)
+LDLR,✓,✓,Retained,—,—,LDL receptor; hepatic lipid uptake
+NFE2L2,✓,✓,Retained,—,—,NFE2L2 (NRF2); oxidative stress defense in NAFLD
+PPARA,✓,✓,Retained,—,—,PPARα; fatty acid oxidation in liver
+PPARG,✓,✓,Retained,—,—,PPARγ; lipid metabolism and insulin sensitivity
+SCD,✓,✓,Retained (literature),—,—,Stearoyl-CoA desaturase; steatosis (PMID: 29970356)
+SOD2,✓,✓,Retained (literature),—,—,Mitochondrial antioxidant; oxidative stress (PMID: 29186770)
+SREBF1,✓,✓,Retained,—,—,SREBP-1c; master regulator of lipogenesis
+TNF,✓,✓,Retained,—,—,TNF-α; key inflammatory mediator in NASH
+TP53,✓,✓,Retained (literature),—,—,p53; oxidative stress-mediated NASH (PMID: 28690198)

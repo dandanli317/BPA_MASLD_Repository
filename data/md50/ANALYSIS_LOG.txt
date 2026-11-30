@@ -1,0 +1,7 @@
+source   : D:\DSH Desktop\BPA与MASLD\BPA-md-50ns
+frames   : 5001 x 10 ps = 50.0 ns
+system   : protein 271 res (207-477) + BPA (33 atoms) + 44 Na+ + 39 Cl- + 12788 water
+PBC      : Trajectory.image_molecules() applied before superposition (required: without it backbone RMSD = 32.6 A, Rg = 35.7 A)
+bound-like   : minimum BPA-protein heavy-atom distance < 4.0 A
+H-bond       : BPA O/N ... protein O/N <= 3.5 A (distance criterion)
+computed     : backbone RMSD, ligand RMSD, Rg, CA RMSF, per-residue contacts (all 5001 frames); DSSP, PCA (every 5th frame); SASA (every 10th frame)

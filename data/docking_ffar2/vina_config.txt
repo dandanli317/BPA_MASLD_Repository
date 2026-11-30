@@ -1,0 +1,20 @@
+# ============================================================
+# Propionate-FFAR2 Docking Configuration (CORRECTED)
+# Receptor: 8G2G (Cryo-EM, 2.6Å) — Li et al. 2024, Cell Research
+# Previous version used: 8JPN (now superseded)
+# ============================================================
+
+receptor = ffar2_exp.pdbqt
+ligand = propionate_charged.pdbqt
+
+center_x = 3.9
+center_y = 22.3
+center_z = 20.9
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3

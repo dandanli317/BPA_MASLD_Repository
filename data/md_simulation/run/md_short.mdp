@@ -1,0 +1,55 @@
+;
+;  md_short.mdp  --  Short Production MD for real CPU run
+;  Duration : 1 ns (500000 steps)
+;  Full 100ns parameters in md.mdp
+;
+
+integrator  = md
+dt          = 0.002
+nsteps      = 500000
+
+nstlist         = 10
+cutoff-scheme   = Verlet
+
+; Electrostatics & VdW
+coulombtype     = PME
+rcoulomb        = 1.2
+rvdw            = 1.2
+pbc             = xyz
+fourierspacing  = 0.12
+pme_order       = 4
+
+; Temperature coupling (Nose-Hoover)
+tcoupl      = Nose-Hoover
+tc-grps     = Protein Non-Protein
+tau_t       = 1.0   1.0
+ref_t       = 300.0 300.0
+
+; Pressure coupling (Parrinello-Rahman)
+pcoupl      = Parrinello-Rahman
+pcoupltype  = isotropic
+tau_p       = 5.0
+ref_p       = 1.0
+compressibility = 4.5e-5
+refcoord_scaling = com
+
+; Constraints
+constraints     = h-bonds
+constraint_algorithm = Lincs
+lincs_iter      = 1
+lincs_order     = 4
+
+; Output frequency
+nstenergy       = 5000
+nstlog          = 5000
+nstxout-compressed = 5000
+nstvout         = 0
+nstfout         = 0
+
+; Dispersion correction
+DispCorr        = EnerPres
+
+; COM motion removal
+comm-mode        = Linear
+comm-grps        = System
+nstcomm          = 100

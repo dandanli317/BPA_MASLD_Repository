@@ -1,0 +1,64 @@
+;
+;  nvt.mdp  --  NVT Equilibration parameters
+;  Duration : 1 ns (500000 steps)
+;  Temperature: 300 K
+;  Thermostat: V-rescale
+;  Position restraints: define = -DPOSRES
+;  Force field: CHARMM36
+;
+
+integrator  = md            ; Leap-frog integrator
+dt          = 0.002         ; Time step (ps)
+nsteps      = 500000        ; 1 ns total (500000 * 0.002 ps)
+
+; Neighbor searching
+nstlist         = 10        ; Update neighbor list every 10 steps
+cutoff-scheme   = Verlet    ; Buffered neighbor searching
+ns_type         = grid      ; Method to determine neighbor list
+
+; Electrostatics & VdW (CHARMM36)
+coulombtype     = PME       ; Particle Mesh Ewald
+rcoulomb-switch = 1.0       ; Coulomb switch distance (nm)
+rvdw-switch     = 1.0       ; LJ switch distance (nm)
+vdwtype         = PME       ; PME for LJ
+rcoulomb        = 1.2       ; Real-space Coulomb cutoff (nm)
+rvdw            = 1.2       ; Real-space LJ cutoff (nm)
+pbc             = xyz       ; Periodic boundary conditions
+
+; Temperature coupling
+tcoupl      = V-rescale    ; Velocity rescale thermostat (Bussi et al.)
+tc-grps     = Protein Non-Protein  ; Coupling groups
+tau_t       = 1.0   1.0    ; Time constant (ps)
+ref_t       = 300.0 300.0  ; Reference temperature (K)
+
+; Pressure coupling (off for NVT)
+pcoupl      = No            ; No pressure coupling for NVT
+
+; Position restraints
+define      = -DPOSRES      ; Enable position restraints
+
+; Constraints
+constraints     = h-bonds   ; Constrain bonds involving hydrogen
+constraint_algorithm = Lincs
+lincs_iter      = 1         ; Number of iterations for LINCS
+lincs_order     = 4         ; Order of LINCS expansion
+
+; Output frequency
+nstenergy       = 1000      ; Write energy every 2 ps
+nstlog          = 1000      ; Write log every 2 ps
+nstxout-compressed = 5000   ; Write compressed coordinates every 10 ps
+nstvout         = 0         ; Do not write velocities
+nstfout         = 0         ; Do not write forces
+nstcalcenergy   = 1         ; Calculate energy every step
+nstcommout      = 1000      ; Write COM every 2 ps
+
+; Dispersion correction
+DispCorr        = EnerPres  ; Dispersion correction for energy and pressure
+
+; Verlet buffer
+verlet-buffer-tolerance = 0.005
+
+; COM motion removal
+comm-mode        = Linear   ; Remove linear COM motion
+comm-grps        = System   ; Remove COM of entire system
+nstcomm          = 100      ; Frequency of COM removal

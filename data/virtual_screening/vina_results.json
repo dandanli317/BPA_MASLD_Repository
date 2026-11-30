@@ -1,0 +1,114 @@
+[
+  {
+    "name": "3-Et-BPA",
+    "energy": -5.782
+  },
+  {
+    "name": "BPA-COOH",
+    "energy": -5.761
+  },
+  {
+    "name": "3-Me-BPA",
+    "energy": -5.64
+  },
+  {
+    "name": "BPZ",
+    "energy": -5.592
+  },
+  {
+    "name": "BPP",
+    "energy": -5.572
+  },
+  {
+    "name": "3-Cl-BPA",
+    "energy": -5.525
+  },
+  {
+    "name": "3-Br-BPA",
+    "energy": -5.481
+  },
+  {
+    "name": "BPS",
+    "energy": -5.459
+  },
+  {
+    "name": "BPA-NH2",
+    "energy": -5.42
+  },
+  {
+    "name": "3,5-diCl-BPA",
+    "energy": -5.344
+  },
+  {
+    "name": "BPA-ether",
+    "energy": -5.336
+  },
+  {
+    "name": "BPE",
+    "energy": -5.332
+  },
+  {
+    "name": "BPA",
+    "energy": -5.295
+  },
+  {
+    "name": "BPA-CH3",
+    "energy": -5.135
+  },
+  {
+    "name": "BPB",
+    "energy": -5.111
+  },
+  {
+    "name": "3,5-diBr-BPA",
+    "energy": -5.109
+  },
+  {
+    "name": "BPA-OCH3-2",
+    "energy": -5.081
+  },
+  {
+    "name": "BPA-thiophene",
+    "energy": -5.038
+  },
+  {
+    "name": "BPA-pyridine",
+    "energy": -5.035
+  },
+  {
+    "name": "TMBPA",
+    "energy": -4.894
+  },
+  {
+    "name": "BPF",
+    "energy": -4.852
+  },
+  {
+    "name": "BPAF",
+    "energy": -4.745
+  },
+  {
+    "name": "TCBPA",
+    "energy": -4.646
+  },
+  {
+    "name": "TBBPA",
+    "energy": -4.574
+  },
+  {
+    "name": "4-nonylphenol",
+    "energy": -4.271
+  },
+  {
+    "name": "4-octylphenol",
+    "energy": -4.228
+  },
+  {
+    "name": "4-tert-butylphenol",
+    "energy": -4.125
+  },
+  {
+    "name": "BPA-sulfone",
+    "energy": 34.885
+  }
+]

@@ -1,0 +1,51 @@
+========================================
+BPA-MASLD R Enrichment Analysis
+Date: 2026-07-16 05:49:36 
+R version: R version 4.1.2 (2021-11-01) 
+========================================
+
+[1/6] Loading required packages...
+Welcome to enrichR
+Checking connections ... 
+Enrichr ... Connection is Live!
+FlyEnrichr ... Connection is Live!
+WormEnrichr ... Connection is Live!
+YeastEnrichr ... Connection is Live!
+FishEnrichr ... Connection is Live!
+OxEnrichr ... Connection is Live!
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+  enrichR databases available: 228 
+
+[2/6] Reading input genes...
+  Input genes: 19 
+  Gene symbols: ACACA, ADIPOQ, AKT1, BCL2, CASP3, CRP, FASN, GCK, IL1B, IL6, LDLR, NFE2L2, PPARA, PPARG, SCD, SOD2, SREBF1, TNF, TP53 
+
+[3/6] Running KEGG pathway enrichment...
+Uploading data to Enrichr... Done.
+  Querying KEGG_2021_Human... Done.
+Parsing results... Done.
+  KEGG pathways tested: 170 
+  Significant (p.adj < 0.05): 111 
+  Top 5 pathways:
+    1. Lipid and atherosclerosis (p.adj=2.41e-13, 10/19)
+    2. Non-alcoholic fatty liver disease (p.adj=5.86e-13, 9/19)
+    3. AMPK signaling pathway (p.adj=6.31e-10, 7/19)
+    4. AGE-RAGE signaling pathway in diabetic complications (p.adj=1.47e-08, 6/19)
+    5. Measles (p.adj=8.66e-08, 6/19)
+
+[4/6] Running GO enrichment analysis...
+Uploading data to Enrichr... Done.
+  Querying GO_Biological_Process_2023... Done.
+Parsing results... Done.
+  GO BP terms tested: 919 
+  Significant (p.adj < 0.05): 675 

@@ -1,0 +1,40 @@
+MODEL 1
+REMARK VINA RESULT:    -5.270      0.000      0.000
+REMARK INTER + INTRA:          -6.672
+REMARK INTER:                  -6.194
+REMARK INTRA:                  -0.478
+REMARK UNBOUND:                -0.478
+REMARK SMILES CC(c1ccc(O)cc1)c1ccc(O)cc1
+REMARK SMILES IDX 2 1 1 2 3 3 6 4 5 5 8 6 4 7 9 8 7 9 10 11 11 12 16 13 12 14
+REMARK SMILES IDX 15 15 13 16 14 17
+REMARK H PARENT 7 10 14 18
+ROOT
+ATOM      1  C   UNL     1      50.022 -30.164  34.065  1.00  0.00     0.046 C 
+ATOM      2  C   UNL     1      51.293 -30.836  34.606  1.00  0.00     0.018 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1      49.987 -28.703  34.503  1.00  0.00    -0.041 A 
+ATOM      4  C   UNL     1      49.954 -26.027  35.329  1.00  0.00     0.115 A 
+ATOM      5  C   UNL     1      49.524 -26.354  34.048  1.00  0.00     0.046 A 
+ATOM      6  C   UNL     1      50.404 -27.011  36.201  1.00  0.00     0.046 A 
+ATOM      7  C   UNL     1      49.544 -27.689  33.637  1.00  0.00     0.008 A 
+ATOM      8  C   UNL     1      50.422 -28.346  35.790  1.00  0.00     0.008 A 
+BRANCH   4   9
+ATOM      9  O   UNL     1      49.953 -24.738  35.772  1.00  0.00    -0.508 OA
+ATOM     10  H   UNL     1      50.408 -24.188  35.115  1.00  0.00     0.293 HD
+ENDBRANCH   4   9
+ENDBRANCH   1   3
+BRANCH   1  11
+ATOM     11  C   UNL     1      49.779 -30.335  32.567  1.00  0.00    -0.041 A 
+ATOM     12  C   UNL     1      48.465 -30.567  32.116  1.00  0.00     0.008 A 
+ATOM     13  C   UNL     1      50.803 -30.258  31.609  1.00  0.00     0.008 A 
+ATOM     14  C   UNL     1      48.183 -30.722  30.757  1.00  0.00     0.046 A 
+ATOM     15  C   UNL     1      50.522 -30.414  30.249  1.00  0.00     0.046 A 
+ATOM     16  C   UNL     1      49.218 -30.645  29.834  1.00  0.00     0.115 A 
+BRANCH  16  17
+ATOM     17  O   UNL     1      48.991 -30.788  28.498  1.00  0.00    -0.508 OA
+ATOM     18  H   UNL     1      48.593 -31.660  28.346  1.00  0.00     0.293 HD
+ENDBRANCH  16  17
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL

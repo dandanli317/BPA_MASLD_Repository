@@ -1,0 +1,17 @@
+{
+  "_note": "MDTraj-generated values (run_md.py). MDTraj RMSD was computed without Cα alignment (superpose) to reference, leading to inflated values that include rigid-body rotation/translation. Rg was computed on the full system (protein + solvent + ions). These values are NOT used in the manuscript.",
+  "_authoritative_source": "md_integration_summary.json (MDAnalysis pipeline) — uses proper Cα alignment for RMSD and protein-only atom selection for Rg. These values ARE used in the manuscript.",
+  "simulation_ns": 3.07,
+  "n_frames": 308,
+  "n_ca": 271,
+  "rmsd_protein_mean": 16.11,
+  "rmsd_protein_std": 2.43,
+  "rmsd_protein_mean_note": "MDTraj: no Cα alignment. MDAnalysis (manuscript): 8.61 Å with proper superposition.",
+  "rmsf_mean": 5.51,
+  "rmsf_std": 8.93,
+  "rmsf_max": 45.03,
+  "rmsf_max_residue": 1,
+  "rg_mean": 38.58,
+  "rg_std": 0.04,
+  "rg_mean_note": "MDTraj: full system Rg (protein + solvent + ions). MDAnalysis (manuscript): 22.14 Å, protein-only."
+}

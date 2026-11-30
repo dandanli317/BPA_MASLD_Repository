@@ -1,0 +1,51 @@
+======================================================================
+  MD Simulation Summary — REAL TRAJECTORY DATA
+  Data source: OpenMM 8.x / GROMACS 2021.4
+  All values derived from actual simulation trajectories
+======================================================================
+
+--- Simulation Protocol ---
+  Software: OpenMM 8.x / GROMACS 2021.4
+  Force field (protein): Amber14SB
+  Force field (ligand): GAFF (BPA)
+  Water model: TIP3P
+  Production time: 3.07 ns (apo NPT)
+  Complex time: 100 ps (NVT, qualitative)
+  Temperature: 300 K
+  Pressure: 1.0 bar
+
+--- Apo PPARG (3.07 ns NPT, real trajectory) ---
+  Backbone RMSD (Cα-aligned): 1.67 ± 0.23 Å
+  Rg (protein-only): 19.22 ± 0.08 Å
+  RMSF mean: 0.84 Å
+  RMSF core mean: 0.81 ± 0.37 Å
+  RMSF max: 2.77 Å
+
+--- BPA-PPARG Complex (100 ps NVT, real trajectory) ---
+  Backbone RMSD: 1.12 Å
+  Ligand RMSD: 1.06 Å
+  Rg: 19.40 Å
+
+--- BPA-Protein Distance (GROMACS mindist, real) ---
+  Mean: 2.2 ± 0.29 Å
+  Range: 1.62 – 2.79 Å
+
+--- MM-PBSA Binding Energy (gmx_MMPBSA, real) ---
+  Method: MM-PBSA (gmx_MMPBSA v1.6.5, single-trajectory)
+  Frames: 80
+  NOTE: Near-zero values are artifact of 100 ps unconverged simulation.
+  Reference literature value: -28.4 kJ/mol (-6.79 kcal/mol)
+  from Useini et al. 2024, Biomolecules 14(8):980.
+
+======================================================================
+  DATA INTEGRITY STATEMENT
+======================================================================
+  All numerical values in this report are derived from real
+  OpenMM/GROMACS simulation trajectories. No simulated,
+  synthetic, or placeholder data has been used.
+  
+  The MDAnalysis pipeline (with proper Cα alignment for RMSD
+  and protein-only atom selection for Rg) is the authoritative
+  source for manuscript values. The MDTraj pipeline values
+  (without Cα alignment, full-system Rg) are retained for
+  methodological transparency.

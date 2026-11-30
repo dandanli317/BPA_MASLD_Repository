@@ -1,0 +1,67 @@
+{
+  "pipeline_version": "2.0",
+  "run_date": "2026-07-19T23:39:23.606628",
+  "run_duration_seconds": 2.507674,
+  "gene_id_mapping": "mygene API (mygene.info)",
+  "datasets": {
+    "GSE130970": {
+      "reference": "Hoang et al. 2019",
+      "pmid": "31467298",
+      "platform": "Illumina HiSeq 2500",
+      "samples": {
+        "Control": 4,
+        "NAFLD": 74
+      },
+      "gene_id_type": "Entrez",
+      "series_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE130nnn/GSE130970/matrix/GSE130970_series_matrix.txt.gz",
+      "suppl_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE130nnn/GSE130970/suppl/GSE130970_all_sample_salmon_tximport_TPM_entrez_gene_ID.csv.gz",
+      "control_rule": {
+        "field": "nafld activity score",
+        "value": "0"
+      },
+      "match_field": "title",
+      "data_source": "local_cache_from_GEO"
+    },
+    "GSE135251": {
+      "reference": "Govaere et al. 2020",
+      "platform": "Illumina HiSeq 4000",
+      "samples": {
+        "Control": 10,
+        "NAFLD": 206
+      },
+      "gene_id_type": "ensembl",
+      "series_matrix_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE135nnn/GSE135251/matrix/GSE135251_series_matrix.txt.gz",
+      "suppl_url": null,
+      "control_rule": {
+        "field": "disease",
+        "value": "Control"
+      },
+      "match_field": "geo_accession",
+      "data_source": "local_cache_from_GEO"
+    }
+  },
+  "test": "Mann-Whitney U (two-sided)",
+  "fold_change": "log2((mean_NAFLD + 0.1) / (mean_Control + 0.1))",
+  "shared_genes": [
+    "ACACA",
+    "ADIPOQ",
+    "AKT1",
+    "BCL2",
+    "CASP3",
+    "CRP",
+    "FASN",
+    "GCK",
+    "IL1B",
+    "IL6",
+    "LDLR",
+    "NFE2L2",
+    "PPARA",
+    "PPARG",
+    "SCD",
+    "SOD2",
+    "SREBF1",
+    "TNF",
+    "TP53"
+  ],
+  "significance_threshold": 0.05
+}

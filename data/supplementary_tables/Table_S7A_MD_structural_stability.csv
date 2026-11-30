@@ -1,0 +1,15 @@
+﻿Metric,BPA-PPARG complex (50 ns NPT),Apo PPARG control (3.077 ns NPT)
+Backbone RMSD (mean ± SD),2.26 ± 0.31,1.67 ± 0.23
+Radius of gyration (mean ± SD),19.28 ± 0.15,19.22 ± 0.08
+SASA (mean ± SD),144.2 ± 2.8,—
+Cα RMSF (mean ± SD),1.08 ± 0.59,0.81 ± 0.37 (core)
+Max Cα RMSF (residue),4.14 (243),2.77 (207)
+Secondary structure: helix / sheet / coil,59.5 / 4.6 / 35.5 %,—
+"Ligand (BPA) RMSD to docked pose, all frames",6.56 ± 11.26,—
+"Ligand RMSD, contact frames only",3.56 ± 7.11,—
+"BPA-protein minimum distance, all frames",4.80 ± 5.56,—
+"BPA-protein minimum distance, contact frames",2.14 ± 0.30,—
+Frames with BPA in contact (< 4 Å),75.3 %,—
+Docked H11 pose occupancy,8.6 % (0–4.1 ns),—
+Second site (H3/Ω-loop face) occupancy,66.6 %,—
+No contact,24.7 %,—

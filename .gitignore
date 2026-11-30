@@ -1,0 +1,19 @@
+# GitHub rejects any single file larger than 100 MB, so the 50 ns production trajectory
+# (748.9 MB, 785,234,688 bytes) cannot be pushed. It is archived with the full deposit on
+# Zenodo, which is the record cited in the Data Availability statement; its SHA-256 is
+# 010AC2A5D81BC91703E69C260CEC4EB664FE38E4A195065C6C532D69DCEB3778.
+raw/md/complex_50ns.xtc
+
+# Anything above GitHub's limit, as a guard against re-adding it by accident
+*.xtc.filtered
+
+# Python and OS clutter
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log.tmp

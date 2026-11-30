@@ -1,0 +1,29 @@
+﻿Rank,Compound,Mean ΔG (kcal/mol),SD,Min,Max,Category
+1,3-Et-BPA,−5.87,0.10,−5.98,−5.76,Alkylated
+2,BPA-sulfone,−5.79,0.17,−5.90,−5.50,Bridge-modified
+3,BPA-COOH,−5.75,0.03,−5.78,−5.71,Functionalized
+4,3-Me-BPA,−5.71,0.08,−5.82,−5.61,Alkylated
+5,BPP,−5.57,0.02,−5.60,−5.55,Parent
+6,BPZ,−5.52,0.08,−5.62,−5.44,Parent
+7,BPS,−5.46,0.01,−5.47,−5.45,Parent
+8,BPA-NH₂,−5.38,0.03,−5.43,−5.35,Functionalized
+9,BPA-ether,−5.35,0.03,−5.38,−5.30,Bridge-modified
+10,BPE,−5.32,0.03,−5.34,−5.27,Parent
+11,3-Cl-BPA,−5.31,0.59,−5.67,−4.27,Halogenated
+12,BPA (parent),−5.31,0.06,−5.36,−5.22,Parent
+13,BPA-CH₃,−5.20,0.06,−5.26,−5.12,Functionalized
+14,BPA-OCH₃-2,−5.13,0.06,−5.19,−5.04,Functionalized
+15,"3,5-diBr-BPA",−5.09,0.02,−5.12,−5.06,Halogenated
+16,BPAF,−5.08,0.51,−5.69,−4.65,Halogenated
+17,BPA-thiophene,−5.00,0.07,−5.09,−4.89,Heterocyclic
+18,BPA-pyridine,−4.98,0.09,−5.03,−4.83,Heterocyclic
+19,BPF,−4.85,0.01,−4.86,−4.85,Parent
+20,3-Br-BPA,−4.72,1.70,−5.52,−1.68,Halogenated
+21,"3,5-diCl-BPA",−4.69,1.39,−5.35,−2.20,Halogenated
+22,TCBPA,−4.64,0.01,−4.65,−4.62,Halogenated
+23,TBBPA,−4.56,0.05,−4.59,−4.47,Halogenated
+24,4-nonylphenol,−4.26,0.05,−4.33,−4.20,Single-ring
+25,4-octylphenol,−4.22,0.04,−4.26,−4.18,Single-ring
+26,4-tert-butylphenol,−4.14,0.02,−4.17,−4.11,Single-ring
+27,BPB,−2.70,5.35,−5.14,6.88,Parent
+28,TMBPA,−1.41,7.86,−4.96,12.65,Alkylated

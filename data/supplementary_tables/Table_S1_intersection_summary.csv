@@ -1,0 +1,20 @@
+Gene,BPA_Interaction,MASLD_Association,Pathway
+ACACA,Up-regulation,Fatty acid synthesis,Lipid biosynthesis
+ADIPOQ,Down-regulation,Adiponectin deficiency,Adipokine signaling
+AKT1,Phosphorylation change,Insulin signaling,PI3K-Akt pathway
+BCL2,Modulation,Anti-apoptosis imbalance,Apoptosis
+CASP3,Activation,Hepatocyte apoptosis,Apoptosis
+CRP,Up-regulation,Systemic inflammation,Inflammatory response
+FASN,Up-regulation,De novo lipogenesis,Lipid biosynthesis
+GCK,Modulation,Hepatic glucose uptake,Glycolysis/Gluconeogenesis
+IL1B,Up-regulation,Inflammatory response,NF-kappa B signaling
+IL6,Up-regulation,Inflammation/fibrosis,Cytokine-cytokine interaction
+LDLR,Down-regulation,Lipid clearance,Lipoprotein metabolism
+NFE2L2,Activation/Dysregulation,Oxidative stress response,Nrf2 signaling
+PPARA,Activation,Fatty acid oxidation,PPAR signaling
+PPARG,Binding/Activation,Adipogenesis/steatosis,PPAR signaling
+SCD,Up-regulation,Steatosis progression,Lipid desaturation
+SOD2,Modulation,Oxidative stress defense,Antioxidant defense
+SREBF1,Binding/Modulation,Lipogenesis regulator,Lipid metabolism
+TNF,Up-regulation,Inflammation/NASH progression,TNF signaling
+TP53,Modulation,Hepatocyte apoptosis,p53 signaling

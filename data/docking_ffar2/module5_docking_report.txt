@@ -1,0 +1,125 @@
+================================================================================
+Module 5: Propionate-FFAR2 Molecular Docking Report (CORRECTED)
+================================================================================
+Date: 2026-06-08
+Software: AutoDock Vina v1.2.3
+
+RECEPTOR (CORRECTED - Experimental Structure)
+---------------------------------------------
+PDB ID: 8G2G
+Source: Li et al. 2024, Cell Research 34:323-326
+Method: Cryo-EM
+Resolution: 2.6 Å (reported)
+Protein: Human FFAR2 (Free Fatty Acid Receptor 2, GPR43)
+Ligand in structure: YVU (allosteric modulator TUG-1375 analog)
+Preparation: mmCIF to PDB conversion, HETATM/HOH removed
+File: ffar2_exp.pdbqt (5,846 atoms)
+
+Previous version used: AlphaFold O15552 (predicted, pLDDT 88.5)
+
+LIGAND (CORRECTED - Charged Form)
+----------------------------------
+Name: Propionate (propionic acid, deprotonated at pH 7.4)
+SMILES: CCC(=O)[O-]
+Formula: C3H5O2-
+MW: 73.07 g/mol
+PubChem CID: 1032
+File: propionate_charged.pdbqt
+Preparation: Open Babel --gen3d, Gasteiger charges, pH 7.4
+Active torsions: 2 (C-C bonds)
+
+Previous version used: Neutral propionic acid (CCC(=O)O)
+
+SEARCH BOX (CORRECTED)
+----------------------
+Center: X=3.9, Y=22.3, Z=20.9
+Size: 20 × 20 × 20 Å
+Grid spacing: 0.375 Å
+
+The search box center was determined from the geometric center of the
+co-crystallized ligand YVU in the experimental structure 8G2G.
+YVU center: X=3.90, Y=22.28, Z=20.89
+This ensures the search is focused on the actual FFAR2 binding pocket.
+
+Previous version center: X=6.2, Y=-1.2, Z=-12.9 (estimated from key residues)
+
+DOCKING PARAMETERS
+------------------
+Exhaustiveness: 32
+Number of modes: 9
+Energy range: 3 kcal/mol
+Random seed: -841715026
+
+RESULTS (CORRECTED)
+-------------------
+Best binding affinity: -3.926 kcal/mol (Pose 1)
+
+All poses:
+  Mode 1:  -3.926 kcal/mol  RMSD=0.000/0.000 Å
+  Mode 2:  -3.924 kcal/mol  RMSD=0.038/1.444 Å
+  Mode 3:  -3.673 kcal/mol  RMSD=0.854/1.719 Å
+  Mode 4:  -3.165 kcal/mol  RMSD=1.269/1.576 Å
+  Mode 5:  -2.930 kcal/mol  RMSD=13.260/14.020 Å
+  Mode 6:  -2.762 kcal/mol  RMSD=4.534/4.891 Å
+  Mode 7:  -2.707 kcal/mol  RMSD=3.391/3.918 Å
+  Mode 8:  -2.696 kcal/mol  RMSD=3.057/3.580 Å
+  Mode 9:  -2.645 kcal/mol  RMSD=10.210/10.730 Å
+
+Cluster analysis:
+  - Poses 1-4: Primary binding site cluster (RMSD < 1.3 Å)
+  - Poses 6-8: Secondary cluster (~3-4.5 Å from pose 1)
+  - Poses 5, 9: Alternative conformations (>10 Å from pose 1)
+
+COMPARISON: BEFORE vs AFTER CORRECTION
+---------------------------------------
+                    Before        After
+Receptor:           AlphaFold     Experimental (8G2G)
+Search center:      (6.2,-1.2,-12.9)  (3.9,22.3,20.9)
+Ligand charge:      Neutral       Deprotonated (pH 7.4)
+Best affinity:      -3.118        -3.926 kcal/mol
+Improvement:        --            +0.808 kcal/mol (+26%)
+
+LITERATURE CONTEXT
+------------------
+Propionate is a known endogenous agonist of FFAR2 with relatively
+low affinity. Reported EC50 values range from ~1-10 mM depending on
+assay conditions and species.
+
+The docking affinity of -3.93 kcal/mol corresponds to weak binding,
+consistent with:
+  - Propionate being a low-affinity endogenous ligand
+  - Millimolar concentrations required for receptor activation
+  - Concentration-driven signaling in the gut (10-50 mM colonic)
+
+The ~0.8 kcal/mol improvement with the experimental structure
+and corrected search box demonstrates the importance of using
+experimentally determined binding site coordinates.
+
+COMPARISON WITH BPA-PPARG
+--------------------------
+  BPA-PPARG:        -6.042 kcal/mol (moderate binding)
+  Propionate-FFAR2: -3.926 kcal/mol (weak binding)
+  Difference:       ~2.1 kcal/mol
+
+This ~40-fold affinity difference (ΔΔG ≈ 2.1 kcal/mol) is consistent
+with BPA being a persistent environmental pollutant that accumulates
+in tissues vs. propionate being a rapidly metabolized endogenous
+metabolite with transient receptor interactions.
+
+OUTPUT FILES
+------------
+- propionate_charged_out.pdbqt: All 9 docking poses
+- vina_log_ffar2_corrected.txt: Full Vina output log
+- vina_config_ffar2_corrected.txt: Corrected configuration file
+- ffar2_exp.pdbqt: Experimental receptor structure
+- 8G2G_receptor.pdb: Raw receptor PDB from mmCIF
+
+================================================================================
+NOTE: This corrected docking uses:
+  1. Experimental cryo-EM structure (8G2G, 2.6Å) instead of AlphaFold prediction
+  2. Co-crystallized ligand center for precise search box positioning
+  3. Deprotonated propionate (physiological pH 7.4)
+
+The previous version used AlphaFold model with estimated search center,
+which produced less accurate results (-3.118 vs -3.926 kcal/mol).
+================================================================================

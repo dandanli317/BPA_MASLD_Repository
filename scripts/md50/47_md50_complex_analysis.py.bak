@@ -1,0 +1,244 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""47_md50_complex_analysis.py — full 50 ns BPA-PPARG complex trajectory analysis.
+
+Input   BPA-md-50ns/{md.gro, md.xtc}
+        5001 frames x 10 ps = 50.0 ns; 42 902 atoms = protein (271 res) + BPA (33)
+        + 44 Na+ + 39 Cl- + 12 788 waters.
+Output  results_md50/derived.npz, summary.json, summary.csv, contacts.csv,
+        ANALYSIS_LOG.txt
+
+Notes
+-----
+* MDTraj's XTC reader cannot open a non-ASCII path, so the script chdir()s into
+  the data folder and uses a relative filename.
+* Periodic images are removed with Trajectory.image_molecules() **before** any
+  superposition -- the fix for the artefact that corrupted the earlier 3 ns run.
+* This mdtraj build has rmsd()/rmsf() (not compute_rmsd) and no pca(), so PCA is
+  done here with a plain SVD of the mean-centred C-alpha coordinate matrix.
+"""
+import csv
+import json
+import os
+import sys
+import io
+
+sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8", errors="replace")
+
+import numpy as np
+import mdtraj as md
+
+SRC = r"D:\DSH Desktop\BPA与MASLD\BPA-md-50ns"
+OUT = r"D:\DSH Desktop\BPA与MASLD\results_md50"
+
+STRIDE_SS = 5
+STRIDE_SASA = 10
+CONTACT_A = 3.5          # heavy-atom contact criterion, angstrom
+CONTACT_A_WIDE = 4.5
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    os.chdir(SRC)
+
+    top = md.load("md.gro").topology
+    prot = top.select("protein")
+    lig = top.select("resname BPA")
+    bb = top.select("protein and backbone")
+    ca_all = top.select("protein and name CA")
+    keep = np.concatenate([prot, lig])
+    lig_local = np.arange(len(prot), len(prot) + len(lig))
+    bb_local = np.searchsorted(keep, bb)
+    ca_local = np.searchsorted(keep, ca_all)
+
+    resseq = np.array([top.atom(i).residue.resSeq for i in prot])
+    resname = np.array([str(top.atom(i).residue.name) for i in prot])
+    # residue boundaries inside the protein block
+    change = np.flatnonzero(np.diff(resseq)) + 1
+    starts = np.concatenate([[0], change])
+    counts = np.diff(np.concatenate([starts, [len(prot)]]))
+    uniq_res = resseq[starts]
+    uniq_name = resname[starts]
+    print("protein: %d atoms, %d residues" % (len(prot), len(uniq_res)))
+
+    log = ["source        : %s" % SRC,
+           "frames        : 5001 x 10 ps = 50.0 ns",
+           "system        : 42902 atoms = protein 271 res + BPA 33 + 44 Na+ + 39 Cl- + 12788 waters",
+           "selections    : %d atoms (protein + BPA)" % len(keep)]
+
+    print("loading ...")
+    t = md.load_xtc("md.xtc", top="md.gro", atom_indices=keep)
+    print("  %d frames, %d atoms" % (t.n_frames, t.n_atoms))
+
+    print("periodic images ...")
+    t.image_molecules(inplace=True)
+    log.append("PBC           : image_molecules() applied before superposition")
+
+    time_ns = t.time / 1000.0
+
+    print("superposition on backbone ...")
+    t.superpose(t, 0, atom_indices=bb_local)
+
+    print("RMSD ...")
+    rmsd_bb = md.rmsd(t, t, 0, atom_indices=bb_local) * 10.0
+    rmsd_lig = md.rmsd(t, t, 0, atom_indices=lig_local) * 10.0
+
+    prot_traj = t.atom_slice(np.arange(len(prot)))
+    print("Rg ...")
+    rg = md.compute_rg(prot_traj) * 10.0
+
+    print("RMSF (CA) ...")
+    ca_traj = t.atom_slice(ca_local)
+    ca_traj = ca_traj.superpose(ca_traj, 0)
+    rmsf_ca = md.rmsf(ca_traj, ca_traj, 0) * 10.0
+    ca_resid = np.array([ca_traj.topology.atom(i).residue.resSeq for i in range(len(ca_local))])
+    ca_resnm = np.array([str(ca_traj.topology.atom(i).residue.name) for i in range(len(ca_local))])
+
+    # ---- ligand contacts: one pass over frames ------------------------------
+    print("ligand-protein distances and per-residue contact occupancy ...")
+    n_f = t.n_frames
+    mind = np.empty(n_f, dtype=np.float32)
+    n_contact_res = np.empty(n_f, dtype=np.int16)
+    n_pair = np.empty(n_f, dtype=np.int32)
+    res_min = np.empty((n_f, len(uniq_res)), dtype=np.float32)
+    for f in range(n_f):
+        lig_xyz = t.xyz[f, lig_local, :]
+        p_xyz = t.xyz[f, :len(prot), :]
+        d2 = ((lig_xyz[:, None, :] - p_xyz[None, :, :]) ** 2).sum(-1)   # (nlig, nprot)
+        d = np.sqrt(d2)
+        mind[f] = d.min() * 10.0
+        n_pair[f] = int((d < CONTACT_A / 10.0).sum())
+        rmin = np.minimum.reduceat(d, starts, axis=1).min(axis=0) * 10.0
+        res_min[f] = rmin
+        n_contact_res[f] = int((rmin < CONTACT_A).sum())
+        if f % 1000 == 0:
+            print("   frame %d/%d" % (f, n_f))
+
+    resid_occ = (res_min < CONTACT_A).mean(axis=0)          # fraction of frames
+    resid_occ_wide = (res_min < CONTACT_A_WIDE).mean(axis=0)
+    resid_meanmin = res_min.mean(axis=0)
+
+    # ---- stride analyses ---------------------------------------------------
+    ts = t[::STRIDE_SS]
+    time_ss = ts.time / 1000.0
+    print("DSSP on %d frames ..." % ts.n_frames)
+    dssp = md.compute_dssp(ts, simplified=True)
+    ss_H = (dssp == "H").mean(axis=1)
+    ss_E = (dssp == "E").mean(axis=1)
+    ss_C = (dssp == "C").mean(axis=1)
+
+    print("SASA every %d frames ..." % STRIDE_SASA)
+    tsa = prot_traj[::STRIDE_SASA]
+    time_sasa = tsa.time / 1000.0
+    sasa = md.shrake_rupley(tsa, n_sphere_points=480).sum(axis=1)
+
+    # hydrogen bonds: BPA O(H) ... protein N/O, distance only (<=3.5 A)
+
+    print("PCA on CA (SVD) ...")
+    pca_traj = ca_traj[::STRIDE_SS]
+    X = pca_traj.xyz.reshape(pca_traj.n_frames, -1).astype(np.float64)
+    X -= X.mean(axis=0, keepdims=True)
+    cov = np.cov(X, rowvar=False)
+    evals, evecs = np.linalg.eigh(cov)
+    order = np.argsort(evals)[::-1]
+    evals = evals[order]
+    evecs = evecs[:, order]
+    proj = X @ evecs[:, :2]
+    var_ratio = evals[:2] / evals.sum()
+    time_pca = pca_traj.time / 1000.0
+
+    # free-energy landscape on PC1/PC2
+    H, xe, ye = np.histogram2d(proj[:, 0], proj[:, 1], bins=80)
+    P = H / H.sum()
+    with np.errstate(divide="ignore"):
+        G = -0.0083144621 * 300.0 * np.log(P)
+    G -= np.nanmin(G[np.isfinite(G)])
+
+    np.savez_compressed(
+        os.path.join(OUT, "derived.npz"),
+        time_ns=time_ns.astype(np.float32),
+        rmsd_bb=rmsd_bb.astype(np.float32),
+        rmsd_lig=rmsd_lig.astype(np.float32),
+        rg=rg.astype(np.float32),
+        mind=mind, n_contact_res=n_contact_res, n_pair=n_pair,
+        resid_occ=resid_occ.astype(np.float32),
+        resid_occ_wide=resid_occ_wide.astype(np.float32),
+        resid_meanmin=resid_meanmin.astype(np.float32),
+        uniq_res=uniq_res, uniq_name=uniq_name,
+        rmsf_ca=rmsf_ca.astype(np.float32), ca_resid=ca_resid, ca_resname=ca_resnm,
+        time_ss=time_ss.astype(np.float32),
+        ss_H=ss_H.astype(np.float32), ss_E=ss_E.astype(np.float32), ss_C=ss_C.astype(np.float32),
+        time_sasa=time_sasa.astype(np.float32), sasa=sasa.astype(np.float32),
+        time_pca=time_pca.astype(np.float32), pc1=proj[:, 0].astype(np.float32),
+        pc2=proj[:, 1].astype(np.float32), var_ratio=var_ratio.astype(np.float32),
+        fel_G=G.astype(np.float32), fel_xe=xe.astype(np.float32), fel_ye=ye.astype(np.float32),
+    )
+
+    def st(a, n=2):
+        return dict(mean=round(float(np.mean(a)), n), sd=round(float(np.std(a)), n),
+                    min=round(float(np.min(a)), n), max=round(float(np.max(a)), n))
+
+    summary = {
+        "system": "BPA-PPARG LBD complex (271 residues + BPA)",
+        "frames": int(n_f), "dt_ps": 10.0, "length_ns": round(float(time_ns[-1]), 2),
+        "backbone_rmsd_A": st(rmsd_bb),
+        "ligand_rmsd_A": st(rmsd_lig),
+        "rg_A": st(rg),
+        "sasa_nm2": st(sasa),
+        "rmsf_ca_A": st(rmsf_ca),
+        "rmsf_ca_max_resid": int(ca_resid[int(np.argmax(rmsf_ca))]),
+        "ligand_min_distance_A": st(mind),
+        "contacts_lt3.5A": {"mean_pairs": round(float(n_pair.mean()), 1),
+                            "mean_residues": round(float(n_contact_res.mean()), 1),
+                            "min": int(n_contact_res.min()), "max": int(n_contact_res.max())},
+        "ss_fraction_mean": {"helix": round(float(ss_H.mean()), 3),
+                             "sheet": round(float(ss_E.mean()), 3),
+                             "coil": round(float(ss_C.mean()), 3)},
+        "pca_variance_explained": [round(float(v), 4) for v in var_ratio],
+        "blocks_10ns_backbone_rmsd_A": [round(float(rmsd_bb[i * 1000:(i + 1) * 1000].mean()), 2)
+                                        for i in range(5)],
+        "top_bpa_contact_residues": [
+            {"resid": int(uniq_res[i]), "name": str(uniq_name[i]),
+             "occupancy": round(float(resid_occ[i]), 3),
+             "mean_min_dist_A": round(float(resid_meanmin[i]), 2)}
+            for i in np.argsort(resid_occ)[::-1][:15] if resid_occ[i] > 0],
+    }
+    with open(os.path.join(OUT, "summary.json"), "w", encoding="utf-8") as f:
+        json.dump(summary, f, indent=2, ensure_ascii=False)
+
+    with open(os.path.join(OUT, "summary.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["quantity", "mean", "sd", "min", "max", "unit"])
+        for k, u in (("backbone_rmsd_A", "A"), ("ligand_rmsd_A", "A"), ("rg_A", "A"),
+                     ("sasa_nm2", "nm^2"), ("rmsf_ca_A", "A"),
+                     ("ligand_min_distance_A", "A")):
+            s = summary[k]
+            w.writerow([k, s["mean"], s["sd"], s["min"], s["max"], u])
+
+    with open(os.path.join(OUT, "contacts.csv"), "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["resid", "resname", "contact_occupancy", "occupancy_wide",
+                    "mean_min_distance_A"])
+        for i in np.argsort(resid_occ)[::-1]:
+            if resid_occ[i] <= 0:
+                continue
+            w.writerow([int(uniq_res[i]), str(uniq_name[i]),
+                        round(float(resid_occ[i]), 4), round(float(resid_occ_wide[i]), 4),
+                        round(float(resid_meanmin[i]), 3)])
+
+    log += ["computed      : backbone RMSD, ligand RMSD, Rg, CA RMSF, ligand-protein "
+            "min distance, per-residue contact occupancy (all 5001 frames);",
+            "                DSSP, PCA (every %dth frame); SASA (every %dth frame)"
+            % (STRIDE_SS, STRIDE_SASA),
+            "outputs       : derived.npz, summary.json, summary.csv, contacts.csv"]
+    with open(os.path.join(OUT, "ANALYSIS_LOG.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(log) + "\n")
+
+    print()
+    print(json.dumps(summary, indent=2, ensure_ascii=False))
+    print()
+    print("written:", OUT)
+
+
+if __name__ == "__main__":
+    main()

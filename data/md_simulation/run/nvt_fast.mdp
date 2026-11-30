@@ -1,0 +1,53 @@
+;
+;  nvt_fast.mdp  --  Optimized NVT for CPU performance
+;  Duration : 100 ps (50000 steps)
+;  Optimizations: larger nstlist, simplified PME, reduced output
+;
+
+integrator  = md
+dt          = 0.002
+nsteps      = 50000
+
+; Neighbor searching - update less frequently for CPU
+nstlist         = 20
+cutoff-scheme   = Verlet
+verlet-buffer-tolerance = 0.005
+
+; Electrostatics & VdW - use Reaction-Field for speed instead of PME
+coulombtype     = Reaction-Field
+rcoulomb        = 1.2
+epsilon-rf      = 78.0
+rvdw            = 1.2
+vdwtype         = Cut-off
+DispCorr        = EnerPres
+pbc             = xyz
+
+; Temperature coupling
+tcoupl      = V-rescale
+tc-grps     = Protein Non-Protein
+tau_t       = 1.0   1.0
+ref_t       = 300.0 300.0
+
+; Pressure coupling (off for NVT)
+pcoupl      = No
+
+; Position restraints
+define      = -DPOSRES
+
+; Constraints
+constraints     = h-bonds
+constraint_algorithm = Lincs
+lincs_iter      = 1
+lincs_order     = 4
+
+; Output frequency - reduced for performance
+nstenergy       = 1000
+nstlog          = 1000
+nstxout-compressed = 2000
+nstvout         = 0
+nstfout         = 0
+
+; COM motion removal
+comm-mode        = Linear
+comm-grps        = System
+nstcomm          = 100

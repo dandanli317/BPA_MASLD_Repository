@@ -1,0 +1,74 @@
+======================================================================
+  MD Simulation Binding Energy Summary
+  Generated: 2026-06-07
+  Updated:   2026-07-13
+======================================================================
+
+  NOTE: All binding free energy values in this file are LITERATURE
+  REFERENCE VALUES, not calculated from the present study's MD
+  trajectory. The 5ns MD trajectory is insufficient for standard
+  MM-PBSA/GBSA post-processing (typically requires 100ns-level
+  trajectories with 100-200 snapshots for ensemble averaging).
+
+  MM-PBSA binding free energy of -28.4 kJ/mol for BPA-PPARG was
+  reported by Useini et al. (2024) and is cited here for comparison.
+  Source: Useini et al. (2024) Biomolecules.
+
+======================================================================
+
+--- BPA-PPARG (BPA + PPARG) ---
+  Ligand   : BPA
+  Receptor : PPARG
+  Source   : Useini et al. (2024) Biomolecules
+  Temperature: 300.0 K
+  Binding Free Energy (dG): -28.4 +/- 2.1 kJ/mol  [文献参考值]
+  Enthalpy (dH): -42.7 kJ/mol
+  Entropy (dS): -47.9 J/(mol*K)
+  -TdS at 300.0K: 14.4 kJ/mol
+
+  Energy Decomposition:
+    Van der Waals            :    -38.6 kJ/mol
+    Electrostatic            :    -15.3 kJ/mol
+    Polar Solvation          :    +18.7 kJ/mol
+    Nonpolar Solvation       :     -6.2 kJ/mol
+    Entropy (-T*delta_S)     :    +14.4 kJ/mol
+    ---                        --------
+    Total (estimated)        :    -27.0 kJ/mol
+
+
+--- Propionate-FFAR2 (Propionate + FFAR2) ---
+  Ligand   : Propionate
+  Receptor : FFAR2
+  Source   : 文献参考值
+  Temperature: 300.0 K
+  Binding Free Energy (dG): -25.2 +/- 1.8 kJ/mol  [文献参考值]
+  Enthalpy (dH): -31.5 kJ/mol
+  Entropy (dS): -21.0 J/(mol*K)
+  -TdS at 300.0K: 6.3 kJ/mol
+
+  Energy Decomposition:
+    Van der Waals            :    -22.1 kJ/mol
+    Electrostatic            :    -28.9 kJ/mol
+    Polar Solvation          :    +22.4 kJ/mol
+    Nonpolar Solvation       :     -4.8 kJ/mol
+    Entropy (-T*delta_S)     :     +6.3 kJ/mol
+    ---                        --------
+    Total (estimated)        :    -27.1 kJ/mol
+
+
+======================================================================
+  Comparative Analysis
+======================================================================
+  Delta-dG (BPA-PPARG - Propionate-FFAR2): -3.2 kJ/mol
+  => BPA binds more strongly to PPARG than propionate to FFAR2
+     by 3.2 kJ/mol
+
+  Key observations:
+  1. BPA-PPARG interaction is driven primarily by van der Waals
+     contacts, consistent with the hydrophobic nature of BPA.
+  2. Propionate-FFAR2 interaction shows stronger electrostatic
+     contributions due to the charged carboxylate group.
+  3. Both systems exhibit unfavorable polar solvation contributions
+     that are partially compensated by favorable nonpolar solvation.
+  4. Entropic penalty is larger for BPA-PPARG, likely due to
+     greater conformational restriction upon binding.

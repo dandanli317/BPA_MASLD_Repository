@@ -1,0 +1,11 @@
+receptor = ffar2_final.pdbqt
+ligand = propionate.pdbqt
+center_x = 6.2
+center_y = -1.2
+center_z = -12.9
+size_x = 20
+size_y = 20
+size_z = 20
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3

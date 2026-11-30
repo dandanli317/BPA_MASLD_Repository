@@ -1,0 +1,42 @@
+{
+  "simulation_protocol": {
+    "software": "OpenMM 8.x / GROMACS 2021.4",
+    "force_field_protein": "Amber14SB",
+    "force_field_ligand": "GAFF (BPA)",
+    "water_model": "TIP3P",
+    "production_time_ns": 3.07,
+    "complex_time_ps": 100,
+    "temperature_k": 300,
+    "pressure_bar": 1.0,
+    "timestep_fs": 2.0
+  },
+  "production_apo": {
+    "backbone_rmsd_mean": 1.67,
+    "backbone_rmsd_std": 0.23,
+    "rg_mean": 19.22,
+    "rg_std": 0.08,
+    "rmsf_mean": 0.84,
+    "rmsf_core_mean": 0.81,
+    "rmsf_core_std": 0.37,
+    "rmsf_max": 2.77,
+    "rmsf_max_residue": 207
+  },
+  "complex_bpa_pparg": {
+    "backbone_rmsd_mean": 1.12,
+    "backbone_rmsd_std": 0.19,
+    "ligand_rmsd_mean": 1.06,
+    "ligand_rmsd_std": 0.25,
+    "rg_mean": 19.4,
+    "rg_std": 0.05
+  },
+  "bpa_protein_distance": {
+    "mean": 2.2,
+    "std": 0.29,
+    "min": 1.62,
+    "max": 2.79
+  },
+  "key_pocket_residues_rmsf": {
+    "_note": "Removed: previous per-residue values (up to 45.24 A) were PBC imaging artifacts. After PBC correction no residue exceeds 2.77 A."
+  },
+  "_pbc_correction_note": "PBC-corrected values: backbone RMSD/Rg/RMSF recomputed with MDTraj image_molecules (equivalent to gmx trjconv -pbc mol) before C-alpha superposition. Previous values (RMSD 8.61 A, Rg 22.14 A, RMSF max 45.24 A) were periodic-boundary imaging artifacts. Complex (100 ps NVT) values also PBC-corrected: backbone RMSD 8.45 -> 1.12 A, ligand RMSD 2.21 -> 1.06 A, Rg 24.02 -> 19.40 A."
+}

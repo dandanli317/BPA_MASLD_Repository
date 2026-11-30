@@ -1,0 +1,99 @@
+================================================================================
+Module 5: Propionate-FFAR2 Molecular Docking Report
+================================================================================
+Date: 2026-06-08
+Software: AutoDock Vina v1.2.3
+
+RECEPTOR
+--------
+Protein: Human FFAR2 (Free Fatty Acid Receptor 2, GPR43)
+UniProt: O15552
+Source: AlphaFold Monomer v2.0 (model_v6)
+pLDDT: 88.5 (mean), 70.5% residues very high confidence (>90)
+File: ffar2_final.pdbqt (3,179 atoms)
+Preparation: Open Babel with Gasteiger charges, pH 7.4
+
+LIGAND
+------
+Name: Propionic acid (Propionate)
+SMILES: CCC(=O)O
+Formula: C3H6O2
+MW: 74.08 g/mol
+PubChem CID: 1032
+File: propionate.pdbqt (21 lines)
+Preparation: Open Babel --gen3d, Gasteiger charges, pH 7.4
+Active torsions: 3 (C-C, C-COOH)
+
+SEARCH BOX
+----------
+Center: X=6.2, Y=-1.2, Z=-12.9
+Size: 20 × 20 × 20 Å
+Grid spacing: 0.375 Å
+
+The search box center was estimated from key FFAR2 binding residues
+(Y90, W174, R180, R255) based on literature (Li et al. 2024 Cell Res).
+
+DOCKING PARAMETERS
+------------------
+Exhaustiveness: 32
+Number of modes: 9
+Energy range: 3 kcal/mol
+Random seed: 1084625640
+
+RESULTS
+-------
+Best binding affinity: -3.118 kcal/mol (Pose 1)
+
+All poses:
+  Mode 1:  -3.118 kcal/mol  RMSD=0.000/0.000 Å
+  Mode 2:  -3.095 kcal/mol  RMSD=9.536/10.130 Å
+  Mode 3:  -3.026 kcal/mol  RMSD=9.109/9.670 Å
+  Mode 4:  -2.974 kcal/mol  RMSD=9.859/10.520 Å
+  Mode 5:  -2.644 kcal/mol  RMSD=12.320/12.590 Å
+  Mode 6:  -2.623 kcal/mol  RMSD=12.080/13.150 Å
+  Mode 7:  -2.536 kcal/mol  RMSD=12.940/13.510 Å
+  Mode 8:  -2.490 kcal/mol  RMSD=12.680/13.540 Å
+  Mode 9:  -2.370 kcal/mol  RMSD=11.450/12.050 Å
+
+Cluster analysis:
+  - Pose 1: Primary binding site (orthosteric)
+  - Poses 2-4: Secondary cluster (~9-10 Å from pose 1)
+  - Poses 5-9: Alternative conformations (>11 Å from pose 1)
+
+LITERATURE CONTEXT
+------------------
+Propionate is a known endogenous agonist of FFAR2 with relatively
+low affinity (EC50 ~1-10 mM range reported in literature). The
+docking affinity of -3.1 kcal/mol corresponds to weak binding,
+consistent with propionate acting as a low-affinity endogenous
+ligand that requires millimolar concentrations for activation.
+
+This is physiologically relevant because:
+  - Colonic propionate concentrations reach 10-50 mM
+  - Portal vein concentrations are ~50-200 µM
+  - Systemic concentrations are ~1-10 µM
+
+The weak binding energy reflects the transient, concentration-driven
+nature of SCFA-FFAR2 signaling in vivo.
+
+COMPARISON WITH BPA-PPARG
+--------------------------
+  BPA-PPARG:   -6.042 kcal/mol (moderate binding)
+  Propionate-FFAR2: -3.118 kcal/mol (weak binding)
+
+The ~3 kcal/mol difference suggests BPA binds PPARG with ~100×
+higher affinity than propionate binds FFAR2, which is consistent
+with BPA being a small molecule EDC that accumulates in tissues
+vs. propionate being a rapidly metabolized endogenous metabolite.
+
+OUTPUT FILES
+------------
+- propionate_out.pdbqt: All 9 docking poses
+- vina_log_ffar2.txt: Full Vina output log
+- vina_config_ffar2.txt: Configuration file
+
+================================================================================
+NOTE: This docking used an AlphaFold-predicted structure (mean pLDDT 88.5)
+instead of an experimental crystal structure. Results should be interpreted
+with appropriate caution and validated against experimental data.
+================================================================================

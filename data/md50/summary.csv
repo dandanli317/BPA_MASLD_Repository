@@ -1,0 +1,9 @@
+﻿quantity,mean,sd,min,max,unit
+backbone_rmsd_A,2.26,0.31,0.01,3.01,A
+rg_A,19.28,0.15,18.87,19.7,A
+sasa_nm2,144.15,2.82,136.8,152.03,nm^2
+rmsf_ca_A_all,1.08,0.59,0.46,4.14,A
+ligand_rmsd_A_all_frames,6.56,11.26,0.0,54.87,A
+ligand_rmsd_A_bound_frames,3.56,7.11,0.0,41.57,A
+ligand_min_distance_A_all_frames,4.8,5.56,1.48,30.92,A
+ligand_min_distance_A_bound_frames,2.14,0.3,1.48,3.93,A

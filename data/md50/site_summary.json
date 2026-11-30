@@ -1,0 +1,350 @@
+{
+  "state_occupancy_percent": {
+    "site A": 8.6,
+    "site B": 66.6,
+    "unbound": 24.7
+  },
+  "site_A_definition": "bound and any of residues 444-451 within 3.5 A (H11 face)",
+  "site_B_definition": "bound (min distance <= 4 A) but not site A",
+  "episodes_min_length_ns": 0.2,
+  "top_contacts_siteA": [
+    {
+      "resid": 444,
+      "name": "GLN",
+      "occupancy": 0.965,
+      "mean_min_dist_A": 2.69
+    },
+    {
+      "resid": 447,
+      "name": "THR",
+      "occupancy": 0.836,
+      "mean_min_dist_A": 3.12
+    },
+    {
+      "resid": 443,
+      "name": "ARG",
+      "occupancy": 0.757,
+      "mean_min_dist_A": 3.26
+    },
+    {
+      "resid": 440,
+      "name": "THR",
+      "occupancy": 0.606,
+      "mean_min_dist_A": 4.35
+    },
+    {
+      "resid": 448,
+      "name": "GLU",
+      "occupancy": 0.426,
+      "mean_min_dist_A": 4.13
+    },
+    {
+      "resid": 451,
+      "name": "GLN",
+      "occupancy": 0.354,
+      "mean_min_dist_A": 4.81
+    },
+    {
+      "resid": 441,
+      "name": "ASP",
+      "occupancy": 0.306,
+      "mean_min_dist_A": 5.06
+    },
+    {
+      "resid": 437,
+      "name": "GLN",
+      "occupancy": 0.231,
+      "mean_min_dist_A": 7.57
+    },
+    {
+      "resid": 477,
+      "name": "TYR",
+      "occupancy": 0.12,
+      "mean_min_dist_A": 5.96
+    }
+  ],
+  "top_contacts_siteB": [
+    {
+      "resid": 252,
+      "name": "MET",
+      "occupancy": 0.432,
+      "mean_min_dist_A": 19.48
+    },
+    {
+      "resid": 256,
+      "name": "MET",
+      "occupancy": 0.426,
+      "mean_min_dist_A": 20.54
+    },
+    {
+      "resid": 280,
+      "name": "ARG",
+      "occupancy": 0.419,
+      "mean_min_dist_A": 17.56
+    },
+    {
+      "resid": 255,
+      "name": "LEU",
+      "occupancy": 0.409,
+      "mean_min_dist_A": 18.48
+    },
+    {
+      "resid": 277,
+      "name": "VAL",
+      "occupancy": 0.397,
+      "mean_min_dist_A": 18.1
+    },
+    {
+      "resid": 259,
+      "name": "GLU",
+      "occupancy": 0.384,
+      "mean_min_dist_A": 19.26
+    },
+    {
+      "resid": 253,
+      "name": "ASN",
+      "occupancy": 0.332,
+      "mean_min_dist_A": 21.41
+    },
+    {
+      "resid": 459,
+      "name": "THR",
+      "occupancy": 0.219,
+      "mean_min_dist_A": 22.59
+    },
+    {
+      "resid": 461,
+      "name": "THR",
+      "occupancy": 0.199,
+      "mean_min_dist_A": 23.03
+    },
+    {
+      "resid": 458,
+      "name": "LYS",
+      "occupancy": 0.186,
+      "mean_min_dist_A": 24.18
+    }
+  ],
+  "top_hbonds_siteA": [
+    {
+      "resid": 443,
+      "name": "ARG",
+      "BPA_atom": "O1",
+      "occupancy": 0.181
+    },
+    {
+      "resid": 437,
+      "name": "GLN",
+      "BPA_atom": "O1",
+      "occupancy": 0.113
+    },
+    {
+      "resid": 477,
+      "name": "TYR",
+      "BPA_atom": "O1",
+      "occupancy": 0.102
+    },
+    {
+      "resid": 444,
+      "name": "GLN",
+      "BPA_atom": "O2",
+      "occupancy": 0.1
+    },
+    {
+      "resid": 441,
+      "name": "ASP",
+      "BPA_atom": "O1",
+      "occupancy": 0.097
+    },
+    {
+      "resid": 451,
+      "name": "GLN",
+      "BPA_atom": "O2",
+      "occupancy": 0.081
+    },
+    {
+      "resid": 437,
+      "name": "GLN",
+      "BPA_atom": "O2",
+      "occupancy": 0.081
+    },
+    {
+      "resid": 441,
+      "name": "ASP",
+      "BPA_atom": "O2",
+      "occupancy": 0.072
+    }
+  ],
+  "top_hbonds_siteB": [
+    {
+      "resid": 259,
+      "name": "GLU",
+      "BPA_atom": "O1",
+      "occupancy": 0.442
+    },
+    {
+      "resid": 280,
+      "name": "ARG",
+      "BPA_atom": "O1",
+      "occupancy": 0.193
+    },
+    {
+      "resid": 253,
+      "name": "ASN",
+      "BPA_atom": "O2",
+      "occupancy": 0.176
+    },
+    {
+      "resid": 263,
+      "name": "LYS",
+      "BPA_atom": "O1",
+      "occupancy": 0.04
+    },
+    {
+      "resid": 457,
+      "name": "LYS",
+      "BPA_atom": "O1",
+      "occupancy": 0.03
+    },
+    {
+      "resid": 457,
+      "name": "LYS",
+      "BPA_atom": "O2",
+      "occupancy": 0.027
+    },
+    {
+      "resid": 255,
+      "name": "LEU",
+      "BPA_atom": "O1",
+      "occupancy": 0.025
+    },
+    {
+      "resid": 256,
+      "name": "MET",
+      "BPA_atom": "O1",
+      "occupancy": 0.023
+    }
+  ],
+  "episodes": [
+    {
+      "state": "site A",
+      "start": 0.0,
+      "end": 3.0,
+      "duration": 3.0
+    },
+    {
+      "state": "site A",
+      "start": 3.0,
+      "end": 4.1,
+      "duration": 1.1
+    },
+    {
+      "state": "unbound",
+      "start": 4.5,
+      "end": 6.7,
+      "duration": 2.2
+    },
+    {
+      "state": "unbound",
+      "start": 6.7,
+      "end": 7.5,
+      "duration": 0.8
+    },
+    {
+      "state": "unbound",
+      "start": 7.6,
+      "end": 8.8,
+      "duration": 1.2
+    },
+    {
+      "state": "unbound",
+      "start": 8.9,
+      "end": 10.4,
+      "duration": 1.5
+    },
+    {
+      "state": "unbound",
+      "start": 10.4,
+      "end": 13.4,
+      "duration": 3.0
+    },
+    {
+      "state": "unbound",
+      "start": 13.5,
+      "end": 13.9,
+      "duration": 0.4
+    },
+    {
+      "state": "site B",
+      "start": 14.1,
+      "end": 22.9,
+      "duration": 8.8
+    },
+    {
+      "state": "unbound",
+      "start": 23.0,
+      "end": 24.4,
+      "duration": 1.5
+    },
+    {
+      "state": "site B",
+      "start": 24.4,
+      "end": 24.7,
+      "duration": 0.3
+    },
+    {
+      "state": "site B",
+      "start": 24.7,
+      "end": 25.0,
+      "duration": 0.3
+    },
+    {
+      "state": "site B",
+      "start": 25.3,
+      "end": 25.6,
+      "duration": 0.3
+    },
+    {
+      "state": "site B",
+      "start": 25.6,
+      "end": 26.6,
+      "duration": 1.0
+    },
+    {
+      "state": "site B",
+      "start": 26.8,
+      "end": 27.1,
+      "duration": 0.3
+    },
+    {
+      "state": "site B",
+      "start": 27.1,
+      "end": 33.4,
+      "duration": 6.2
+    },
+    {
+      "state": "unbound",
+      "start": 33.4,
+      "end": 34.0,
+      "duration": 0.6
+    },
+    {
+      "state": "unbound",
+      "start": 34.2,
+      "end": 34.5,
+      "duration": 0.3
+    },
+    {
+      "state": "unbound",
+      "start": 34.5,
+      "end": 34.8,
+      "duration": 0.3
+    },
+    {
+      "state": "site B",
+      "start": 34.9,
+      "end": 50.0,
+      "duration": 15.1
+    }
+  ]
+}

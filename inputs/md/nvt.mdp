@@ -1,0 +1,38 @@
+; nvt.mdp - NVT 平衡 (100 ps)
+integrator  = md
+dt          = 0.002
+nsteps      = 50000          ; 100 ps
+
+cutoff-scheme   = Verlet
+nstlist         = 10
+coulombtype     = PME
+rcoulomb        = 1.0
+rvdw            = 1.0
+DispCorr        = EnerPres
+pbc             = xyz
+
+tcoupl      = V-rescale
+tc-grps     = Protein Non-Protein
+tau_t       = 0.1   0.1
+ref_t       = 300   300
+
+pcoupl      = no
+
+constraints         = h-bonds
+constraint_algorithm = LINCS
+
+; 输出
+nstxout-compressed  = 5000
+nstenergy           = 5000
+nstlog              = 5000
+
+; COM 去除
+comm-mode   = Linear
+comm-grps   = System
+nstcomm     = 100
+
+gen-vel     = yes
+gen-temp    = 300
+gen-seed    = 42
+
+; 位置约束（蛋白重原子 + BPA�?define      = -DPOSRES

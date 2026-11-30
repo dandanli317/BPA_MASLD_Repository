@@ -1,0 +1,48 @@
+================================================================
+MD Integration Report — BPA-PPARG LBD Simulation
+================================================================
+Generated: 2026-07-22T06:43:50.277391
+
+SIMULATION PROTOCOL
+-------------------
+Software:       OpenMM 8.x / GROMACS 2021.4
+Force Field:    Amber14SB (protein)
+                GAFF (BPA) (ligand)
+Water Model:    TIP3P
+Temperature:    300 K
+Pressure:       1.0 bar
+Timestep:       2.0 fs
+
+PRODUCTION PHASE (Apo PPARG, 3.07 ns NPT)
+-----------------------------------------------------------
+Backbone RMSD:  1.67 ± 0.23 Å  (PBC-corrected)
+Rg:             19.22 ± 0.08 Å  (PBC-corrected)
+Core RMSF:      0.81 ± 0.37 Å  (PBC-corrected)
+Max RMSF:       2.77 Å (N-terminus, PBC-corrected)
+
+COMPLEX PHASE (BPA-PPARG, 100 ps NVT)
+---------------------------------------------------------
+Backbone RMSD:  1.12 Å  (PBC-corrected)
+Ligand RMSD:    1.06 Å  (PBC-corrected)
+Rg:             19.40 Å  (PBC-corrected)
+
+BPA-PROTEIN DISTANCE
+--------------------
+Mean:           2.2 Å
+Range:          1.62–2.79 Å
+
+BINDING ENERGY (MM-PBSA)
+------------------------
+ΔG_GB:          0.00 kcal/mol
+ΔG_PB:          -0.09 kcal/mol
+
+KEY POCKET RESIDUES (RMSF)
+---------------------------
+  (Previously listed residues with "elevated RMSF" up to 45.24 Å; these were
+   periodic-boundary imaging artifacts. After PBC correction no residue exceeds
+   2.77 Å — see PBC-corrected values in results/md_simulation/pbc_corrected/.)
+
+================================================================
+DATA INTEGRITY: All values derived from real GROMACS trajectory
+analysis (MDAnalysis). No simulated or placeholder data.
+================================================================

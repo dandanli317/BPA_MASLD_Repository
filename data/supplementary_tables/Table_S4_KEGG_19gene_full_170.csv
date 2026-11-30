@@ -1,0 +1,171 @@
+﻿Rank,KEGG pathway,Overlap,p value,p.adjust,Significant
+1,Lipid and atherosclerosis,10/215,1.42e-15,2.41e-13,Yes
+2,Non-alcoholic fatty liver disease,9/155,6.89e-15,5.86e-13,Yes
+3,AMPK signaling pathway,7/120,1.11e-11,6.31e-10,Yes
+4,AGE-RAGE signaling pathway in diabetic complications,6/100,3.45e-10,1.47e-08,Yes
+5,Measles,6/139,2.55e-09,8.66e-08,Yes
+6,Hepatitis C,6/157,5.30e-09,1.50e-07,Yes
+7,Hepatitis B,6/162,6.40e-09,1.55e-07,Yes
+8,Tuberculosis,6/180,1.20e-08,2.56e-07,Yes
+9,Epstein-Barr virus infection,6/202,2.40e-08,4.53e-07,Yes
+10,Longevity regulating pathway,5/102,3.43e-08,5.84e-07,Yes
+11,Human cytomegalovirus infection,6/225,4.55e-08,6.49e-07,Yes
+12,Insulin resistance,5/108,4.58e-08,6.49e-07,Yes
+13,TNF signaling pathway,5/112,5.50e-08,6.68e-07,Yes
+14,Toxoplasmosis,5/112,5.50e-08,6.68e-07,Yes
+15,Salmonella infection,6/249,8.31e-08,9.41e-07,Yes
+16,Insulin signaling pathway,5/137,1.51e-07,1.60e-06,Yes
+17,Fluid shear stress and atherosclerosis,5/139,1.62e-07,1.62e-06,Yes
+18,Apoptosis,5/142,1.80e-07,1.70e-06,Yes
+19,Herpes simplex virus 1 infection,7/498,2.21e-07,1.89e-06,Yes
+20,Legionellosis,4/57,2.23e-07,1.89e-06,Yes
+21,Influenza A,5/172,4.68e-07,3.74e-06,Yes
+22,Adipocytokine signaling pathway,4/69,4.83e-07,3.74e-06,Yes
+23,PPAR signaling pathway,4/74,6.42e-07,4.74e-06,Yes
+24,Pertussis,4/76,7.14e-07,5.06e-06,Yes
+25,Colorectal cancer,4/86,1.18e-06,7.99e-06,Yes
+26,Small cell lung cancer,4/92,1.54e-06,1.01e-05,Yes
+27,IL-17 signaling pathway,4/94,1.68e-06,1.06e-05,Yes
+28,Amoebiasis,4/102,2.33e-06,1.37e-05,Yes
+29,Chagas disease,4/102,2.33e-06,1.37e-05,Yes
+30,Toll-like receptor signaling pathway,4/104,2.52e-06,1.38e-05,Yes
+31,C-type lectin receptor signaling pathway,4/104,2.52e-06,1.38e-05,Yes
+32,Shigellosis,5/246,2.73e-06,1.45e-05,Yes
+33,Glucagon signaling pathway,4/107,2.82e-06,1.45e-05,Yes
+34,Sphingolipid signaling pathway,4/119,4.31e-06,2.15e-05,Yes
+35,African trypanosomiasis,3/37,5.53e-06,2.64e-05,Yes
+36,Osteoclast differentiation,4/127,5.58e-06,2.64e-05,Yes
+37,MAPK signaling pathway,5/294,6.51e-06,2.99e-05,Yes
+38,Pathways in cancer,6/531,6.88e-06,3.08e-05,Yes
+39,Yersinia infection,4/137,7.54e-06,3.29e-05,Yes
+40,Graft-versus-host disease,3/42,8.15e-06,3.46e-05,Yes
+41,Type II diabetes mellitus,3/46,1.08e-05,4.46e-05,Yes
+42,Malaria,3/50,1.38e-05,5.61e-05,Yes
+43,Alzheimer disease,5/369,1.96e-05,7.73e-05,Yes
+44,NOD-like receptor signaling pathway,4/181,2.26e-05,8.74e-05,Yes
+45,Kaposi sarcoma-associated herpesvirus infection,4/193,2.91e-05,1.10e-04,Yes
+46,Inflammatory bowel disease,3/65,3.06e-05,1.13e-04,Yes
+47,Pathogenic Escherichia coli infection,4/197,3.15e-05,1.14e-04,Yes
+48,Proteoglycans in cancer,4/205,3.68e-05,1.30e-04,Yes
+49,Central carbon metabolism in cancer,3/70,3.82e-05,1.33e-04,Yes
+50,Human immunodeficiency virus 1 infection,4/212,4.20e-05,1.43e-04,Yes
+51,p53 signaling pathway,3/73,4.33e-05,1.44e-04,Yes
+52,Human T-cell leukemia virus 1 infection,4/219,4.76e-05,1.56e-04,Yes
+53,Pathways of neurodegeneration,5/475,6.53e-05,2.09e-04,Yes
+54,Rheumatoid arthritis,3/93,8.94e-05,2.81e-04,Yes
+55,Prostate cancer,3/97,1.01e-04,3.13e-04,Yes
+56,Hematopoietic cell lineage,3/99,1.08e-04,3.27e-04,Yes
+57,Prion disease,4/273,1.12e-04,3.34e-04,Yes
+58,NF-kappa B signaling pathway,3/104,1.25e-04,3.65e-04,Yes
+59,Fatty acid biosynthesis,2/18,1.30e-04,3.74e-04,Yes
+60,HIF-1 signaling pathway,3/109,1.43e-04,4.06e-04,Yes
+61,Huntington disease,4/306,1.74e-04,4.84e-04,Yes
+62,Neurotrophin signaling pathway,3/119,1.86e-04,5.09e-04,Yes
+63,Human papillomavirus infection,4/331,2.35e-04,6.33e-04,Yes
+64,FoxO signaling pathway,3/131,2.46e-04,6.55e-04,Yes
+65,PI3K-Akt signaling pathway,4/354,3.03e-04,7.93e-04,Yes
+66,Amyotrophic lateral sclerosis,4/364,3.37e-04,8.68e-04,Yes
+67,Gastric cancer,3/149,3.60e-04,9.13e-04,Yes
+68,Cellular senescence,3/156,4.12e-04,1.03e-03,Yes
+69,Necroptosis,3/159,4.35e-04,1.07e-03,Yes
+70,JAK-STAT signaling pathway,3/162,4.60e-04,1.12e-03,Yes
+71,Thyroid cancer,2/37,5.58e-04,1.34e-03,Yes
+72,Transcriptional misregulation in cancer,3/192,7.54e-04,1.76e-03,Yes
+73,Type I diabetes mellitus,2/43,7.54e-04,1.76e-03,Yes
+74,Coronavirus disease,3/232,1.30e-03,2.99e-03,Yes
+75,Endometrial cancer,2/58,1.37e-03,3.10e-03,Yes
+76,Chemical carcinogenesis,3/239,1.42e-03,3.17e-03,Yes
+77,Cytosolic DNA-sensing pathway,2/63,1.61e-03,3.56e-03,Yes
+78,Fc epsilon RI signaling pathway,2/68,1.88e-03,4.09e-03,Yes
+79,Prolactin signaling pathway,2/70,1.99e-03,4.28e-03,Yes
+80,Melanoma,2/72,2.10e-03,4.41e-03,Yes
+81,Non-small cell lung cancer,2/72,2.10e-03,4.41e-03,Yes
+82,Glioma,2/75,2.28e-03,4.72e-03,Yes
+83,Chronic myeloid leukemia,2/76,2.34e-03,4.73e-03,Yes
+84,Pancreatic cancer,2/76,2.34e-03,4.73e-03,Yes
+85,Leishmaniasis,2/77,2.40e-03,4.80e-03,Yes
+86,Cytokine-cytokine receptor interaction,3/295,2.58e-03,5.11e-03,Yes
+87,MicroRNAs in cancer,3/310,2.97e-03,5.81e-03,Yes
+88,Hypertrophic cardiomyopathy,2/90,3.26e-03,6.29e-03,Yes
+89,Viral protein interaction with cytokine and cytokine receptor,2/100,4.00e-03,7.65e-03,Yes
+90,T cell receptor signaling pathway,2/104,4.32e-03,8.17e-03,Yes
+91,Th17 cell differentiation,2/107,4.57e-03,8.54e-03,Yes
+92,"Neomycin, kanamycin and gentamicin biosynthesis",1/5,4.74e-03,8.76e-03,Yes
+93,Cholinergic synapse,2/113,5.08e-03,9.29e-03,Yes
+94,Thyroid hormone signaling pathway,2/121,5.80e-03,1.05e-02,Yes
+95,Natural killer cell mediated cytotoxicity,2/131,6.77e-03,1.21e-02,Yes
+96,Autophagy,2/137,7.38e-03,1.29e-02,Yes
+97,Estrogen signaling pathway,2/137,7.38e-03,1.29e-02,Yes
+98,Breast cancer,2/147,8.45e-03,1.47e-02,Yes
+99,Adrenergic signaling in cardiomyocytes,2/150,8.79e-03,1.51e-02,Yes
+100,mTOR signaling pathway,2/154,9.24e-03,1.57e-02,Yes
+101,Hepatocellular carcinoma,2/168,1.09e-02,1.84e-02,Yes
+102,Focal adhesion,2/201,1.54e-02,2.56e-02,Yes
+103,Viral carcinogenesis,2/203,1.56e-02,2.56e-02,Yes
+104,Diabetic cardiomyopathy,2/203,1.56e-02,2.56e-02,Yes
+105,cAMP signaling pathway,2/216,1.76e-02,2.85e-02,Yes
+106,Parkinson disease,2/249,2.30e-02,3.68e-02,Yes
+107,Maturity onset diabetes of the young,1/26,2.44e-02,3.88e-02,Yes
+108,Biosynthesis of unsaturated fatty acids,1/27,2.54e-02,3.99e-02,Yes
+109,Asthma,1/31,2.91e-02,4.49e-02,Yes
+110,Galactose metabolism,1/31,2.91e-02,4.49e-02,Yes
+111,Propanoate metabolism,1/34,3.18e-02,4.87e-02,Yes
+112,Starch and sucrose metabolism,1/36,3.37e-02,5.11e-02,No
+113,Allograft rejection,1/38,3.55e-02,5.34e-02,No
+114,Bladder cancer,1/41,3.83e-02,5.66e-02,No
+115,Ferroptosis,1/41,3.83e-02,5.66e-02,No
+116,Carbohydrate digestion and absorption,1/47,4.37e-02,6.35e-02,No
+117,Pyruvate metabolism,1/47,4.37e-02,6.35e-02,No
+118,Amino sugar and nucleotide sugar metabolism,1/48,4.46e-02,6.38e-02,No
+119,Intestinal immune network for IgA production,1/48,4.46e-02,6.38e-02,No
+120,Cholesterol metabolism,1/50,4.65e-02,6.58e-02,No
+121,Ovarian steroidogenesis,1/51,4.74e-02,6.66e-02,No
+122,Regulation of lipolysis in adipocytes,1/55,5.10e-02,7.11e-02,No
+123,Hedgehog signaling pathway,1/56,5.19e-02,7.17e-02,No
+124,VEGF signaling pathway,1/59,5.46e-02,7.49e-02,No
+125,Viral myocarditis,1/60,5.55e-02,7.55e-02,No
+126,Basal cell carcinoma,1/63,5.82e-02,7.85e-02,No
+127,GnRH secretion,1/64,5.91e-02,7.91e-02,No
+128,Cortisol synthesis and secretion,1/65,6.00e-02,7.97e-02,No
+129,Acute myeloid leukemia,1/67,6.18e-02,8.08e-02,No
+130,Glycolysis / Gluconeogenesis,1/67,6.18e-02,8.08e-02,No
+131,Mitophagy,1/68,6.27e-02,8.14e-02,No
+132,Renal cell carcinoma,1/69,6.36e-02,8.18e-02,No
+133,Epithelial cell signaling in Helicobacter pylori infection,1/70,6.45e-02,8.18e-02,No
+134,RIG-I-like receptor signaling pathway,1/70,6.45e-02,8.18e-02,No
+135,Antigen processing and presentation,1/78,7.16e-02,9.01e-02,No
+136,B cell receptor signaling pathway,1/81,7.42e-02,9.28e-02,No
+137,Peroxisome,1/82,7.51e-02,9.32e-02,No
+138,ErbB signaling pathway,1/85,7.78e-02,9.58e-02,No
+139,Insulin secretion,1/86,7.86e-02,9.62e-02,No
+140,PD-L1 expression and PD-1 checkpoint pathway in cancer,1/89,8.13e-02,9.87e-02,No
+141,Bile secretion,1/90,8.22e-02,9.91e-02,No
+142,TGF-beta signaling pathway,1/94,8.57e-02,1.03e-01,No
+143,Dilated cardiomyopathy,1/96,8.74e-02,1.03e-01,No
+144,Fc gamma R-mediated phagocytosis,1/97,8.83e-02,1.03e-01,No
+145,Aldosterone synthesis and secretion,1/98,8.91e-02,1.03e-01,No
+146,Choline metabolism in cancer,1/98,8.91e-02,1.03e-01,No
+147,Inflammatory mediator regulation of TRP channels,1/98,8.91e-02,1.03e-01,No
+148,Progesterone-mediated oocyte maturation,1/100,9.09e-02,1.04e-01,No
+149,"Parathyroid hormone synthesis, secretion and action",1/106,9.61e-02,1.10e-01,No
+150,Serotonergic synapse,1/113,1.02e-01,1.16e-01,No
+151,"Growth hormone synthesis, secretion and action",1/119,1.07e-01,1.21e-01,No
+152,Cell cycle,1/124,1.11e-01,1.24e-01,No
+153,Platelet activation,1/124,1.11e-01,1.24e-01,No
+154,Relaxin signaling pathway,1/129,1.16e-01,1.28e-01,No
+155,Dopaminergic synapse,1/132,1.18e-01,1.30e-01,No
+156,Systemic lupus erythematosus,1/135,1.21e-01,1.32e-01,No
+157,Apelin signaling pathway,1/137,1.22e-01,1.33e-01,No
+158,Signaling pathways regulating pluripotency of stem cells,1/143,1.28e-01,1.36e-01,No
+159,Spinocerebellar ataxia,1/143,1.28e-01,1.36e-01,No
+160,Phospholipase D signaling pathway,1/148,1.32e-01,1.40e-01,No
+161,Cushing syndrome,1/155,1.37e-01,1.45e-01,No
+162,Wnt signaling pathway,1/166,1.47e-01,1.54e-01,No
+163,cGMP-PKG signaling pathway,1/167,1.47e-01,1.54e-01,No
+164,Protein processing in endoplasmic reticulum,1/171,1.51e-01,1.56e-01,No
+165,Neutrophil extracellular trap formation,1/189,1.65e-01,1.70e-01,No
+166,Chemokine signaling pathway,1/192,1.68e-01,1.72e-01,No
+167,Rap1 signaling pathway,1/210,1.82e-01,1.85e-01,No
+168,Thermogenesis,1/232,1.99e-01,2.00e-01,No
+169,Ras signaling pathway,1/232,1.99e-01,2.00e-01,No
+170,Endocytosis,1/252,2.14e-01,2.14e-01,No

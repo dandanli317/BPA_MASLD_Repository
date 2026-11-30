@@ -1,0 +1,20 @@
+﻿Gene,Log₂FC GSE130970,Sig GSE130970,Log₂FC GSE135251,Sig GSE135251,Concordance
+CASP3,+0.39,Yes,+0.54,Yes,Concordant (Sig)
+FASN,+1.35,Yes,+2.80,Yes,Concordant (Sig)
+SCD,+1.27,Yes,+2.76,Yes,Concordant (Sig)
+ACACA,+0.58,Yes,0.00,No,Unclassified
+ADIPOQ,+0.09,No,+2.61,No,Concordant
+AKT1,+0.32,No,+0.70,Yes,Mixed
+BCL2,+0.47,No,−0.06,No,Discordant
+CRP,+2.60,Yes,−1.26,No,Discordant
+GCK,+1.51,No,+2.73,Yes,Mixed
+IL1B,+1.32,Yes,−0.76,No,Discordant
+IL6,+0.17,No,−4.16,Yes,Discordant
+LDLR,+0.60,No,−0.02,No,Discordant
+NFE2L2,−0.07,No,−0.11,No,Concordant
+PPARA,−0.29,No,+0.26,Yes,Discordant
+PPARG,+0.29,No,−0.05,No,Discordant
+SOD2,+0.43,No,0.00,No,Unclassified
+SREBF1,+0.42,No,+1.44,Yes,Mixed
+TNF,+1.35,Yes,0.00,No,Unclassified
+TP53,+0.38,No,+0.50,Yes,Mixed

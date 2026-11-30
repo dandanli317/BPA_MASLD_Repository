@@ -1,0 +1,119 @@
+{
+  "frames": 25001,
+  "time_range_ns": [
+    0.0,
+    50.0
+  ],
+  "statistics_from_1ns": {
+    "Potential": {
+      "mean": -575862.203,
+      "sd": 833.028,
+      "min": -579304.438,
+      "max": -572632.125
+    },
+    "Kinetic En.": {
+      "mean": 109845.473,
+      "sd": 589.03,
+      "min": 107268.734,
+      "max": 112650.688
+    },
+    "Total Energy": {
+      "mean": -466016.73,
+      "sd": 1117.443,
+      "min": -470749.5,
+      "max": -461647.219
+    },
+    "Conserved En.": {
+      "mean": -66346.853,
+      "sd": 221770.606,
+      "min": -451489.5,
+      "max": 317840.531
+    },
+    "Temperature": {
+      "mean": 299.989,
+      "sd": 1.609,
+      "min": 292.952,
+      "max": 307.65
+    },
+    "T-Protein": {
+      "mean": 300.067,
+      "sd": 3.926,
+      "min": 285.206,
+      "max": 315.374
+    },
+    "Pressure": {
+      "mean": 0.532,
+      "sd": 135.039,
+      "min": -610.982,
+      "max": 547.229
+    },
+    "Density": {
+      "mean": 1023.095,
+      "sd": 2.377,
+      "min": 1013.509,
+      "max": 1032.559
+    },
+    "Volume": {
+      "mean": 428.432,
+      "sd": 0.995,
+      "min": 424.503,
+      "max": 432.482
+    },
+    "Constr. rmsd": {
+      "mean": 0.0,
+      "sd": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "energy_terms_available": [
+    "Bond",
+    "Angle",
+    "Proper Dih.",
+    "Per. Imp. Dih.",
+    "LJ-14",
+    "Coulomb-14",
+    "LJ (SR)",
+    "Disper. corr.",
+    "Coulomb (SR)",
+    "Coul. recip.",
+    "Potential",
+    "Kinetic En.",
+    "Total Energy",
+    "Conserved En.",
+    "Temperature",
+    "Pres. DC",
+    "Pressure",
+    "Constr. rmsd",
+    "Box-X",
+    "Box-Y",
+    "Box-Z",
+    "Volume",
+    "Density",
+    "pV",
+    "Enthalpy",
+    "Vir-XX",
+    "Vir-XY",
+    "Vir-XZ",
+    "Vir-YX",
+    "Vir-YY",
+    "Vir-YZ",
+    "Vir-ZX",
+    "Vir-ZY",
+    "Vir-ZZ",
+    "Pres-XX",
+    "Pres-XY",
+    "Pres-XZ",
+    "Pres-YX",
+    "Pres-YY",
+    "Pres-YZ",
+    "Pres-ZX",
+    "Pres-ZY",
+    "Pres-ZZ",
+    "#Surf*SurfTen",
+    "T-Protein",
+    "T-non-Protein",
+    "Lamb-Protein",
+    "Lamb-non-Protein"
+  ]
+}

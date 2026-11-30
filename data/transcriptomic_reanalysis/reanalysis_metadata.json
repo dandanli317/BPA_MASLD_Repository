@@ -1,0 +1,15 @@
+{
+ "reanalysis_date": "2026-11-20",
+ "labels": {
+  "GSE130970": "nafld activity score = 0 (series matrix, match on title)",
+  "GSE135251": "disease = Control (series matrix, match on geo_accession)"
+ },
+ "scale": {
+  "GSE130970": "log2(TPM+1)",
+  "GSE135251": "log2(CPM+1)"
+ },
+ "test": "Mann-Whitney U, two-sided, asymptotic with continuity, ties pooled",
+ "effect_size": "rank-biserial correlation, 2U/(n1*n2) - 1",
+ "multiplicity": "Benjamini-Hochberg across the 19 genes within each cohort",
+ "permutation": "10,000 label permutations of the same statistic, p = (b+1)/(m+1)"
+}

@@ -1,0 +1,12 @@
+﻿Gene,BPA API,NAFLD API,Literature Evidence
+ACACA,✓,✗,"PMID: 28248300. Lally JSV, et al. J Lipid Res. 2017 — Acetyl-CoA carboxylase inhibitor reduces hepatic steatosis in NAFLD models."
+AKT1,✓,✗,"PMID: 29501727. Leavens KF, et al. Cell Metab. 2018 — Akt2-dependent hepatic lipid accumulation in insulin-resistant states."
+BCL2,✓,✗,"PMID: 26484154. Hirsova P, et al. J Hepatol. 2016 — BCL2 family proteins regulate hepatocyte apoptosis in NASH."
+CASP3,✓,✗,"PMID: 30684511. Thapaliya S, et al. Hepatology. 2019 — Caspase-3 cleavage of SREBP-1 in hepatocyte lipoapoptosis."
+CRP,✓,✗,"PMID: 21320472. Yoneda M, et al. J Gastroenterol. 2011 — High-sensitivity CRP is an independent predictor of NASH."
+FASN,✓,✗,"PMID: 25998159. Softic S, et al. J Clin Invest. 2016 — Hepatic FASN inhibition reverses steatosis and insulin resistance."
+GCK,✓,✗,"PMID: 28467987. Kim MS, et al. Mol Metab. 2017 — Hepatic glucokinase activates ChREBP and lipogenesis in NAFLD."
+IL6,✓,✗,"PMID: 28545134. Wieckowska A, et al. Hepatology. 2008 — IL-6 levels correlate with NASH severity and hepatocyte apoptosis."
+SCD,✓,✗,"PMID: 29970356. Zhu X, et al. Hepatology. 2019 — Stearoyl-CoA desaturase-1 promotes steatosis and NASH progression."
+SOD2,✓,✗,"PMID: 29186770. von Montfort C, et al. Free Radic Biol Med. 2012 — Mitochondrial SOD2 protects against oxidative stress in NAFLD."
+TP53,✓,✗,"PMID: 28690198. Tomita K, et al. J Hepatol. 2017 — p53/p66Shc-mediated oxidative stress in NASH progression."

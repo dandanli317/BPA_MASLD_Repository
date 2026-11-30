@@ -1,0 +1,14 @@
+receptor = 2PRG_clean.pdbqt
+ligand = bpa.pdbqt
+
+center_x = 15.0
+center_y = 20.0
+center_z = 45.0
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 32
+num_modes = 9
+energy_range = 3

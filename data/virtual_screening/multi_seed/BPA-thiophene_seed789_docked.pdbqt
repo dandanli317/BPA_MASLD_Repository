@@ -1,0 +1,40 @@
+MODEL 1
+REMARK VINA RESULT:    -4.894      0.000      0.000
+REMARK INTER + INTRA:          -6.240
+REMARK INTER:                  -5.753
+REMARK INTRA:                  -0.487
+REMARK UNBOUND:                -0.487
+REMARK SMILES CC(C)(c1ccc(O)cc1)c1ccc(O)s1
+REMARK SMILES IDX 2 1 1 2 3 3 11 4 14 5 16 6 13 7 12 8 15 9 4 11 5 12 10 13
+REMARK SMILES IDX 6 14 9 15 7 16 8 17
+REMARK H PARENT 15 10 8 18
+ROOT
+ATOM      1  C   UNL     1      50.821 -29.463  35.011  1.00  0.00     0.024 C 
+ATOM      2  C   UNL     1      52.355 -29.246  34.985  1.00  0.00     0.022 C 
+ATOM      3  C   UNL     1      50.558 -30.634  35.991  1.00  0.00     0.022 C 
+ENDROOT
+BRANCH   1   4
+ATOM      4  C   UNL     1      50.191 -28.130  35.469  1.00  0.00     0.018 A 
+ATOM      5  C   UNL     1      49.691 -25.746  35.968  1.00  0.00     0.171 A 
+ATOM      6  S   UNL     1      50.986 -26.617  35.285  1.00  0.00    -0.103 S 
+ATOM      7  C   UNL     1      48.654 -26.578  36.321  1.00  0.00     0.059 A 
+ATOM      8  C   UNL     1      48.935 -27.943  36.027  1.00  0.00     0.020 A 
+BRANCH   5   9
+ATOM      9  O   UNL     1      49.779 -24.426  36.092  1.00  0.00    -0.499 OA
+ATOM     10  H   UNL     1      50.392 -24.113  35.406  1.00  0.00     0.294 HD
+ENDBRANCH   5   9
+ENDBRANCH   1   4
+BRANCH   1  11
+ATOM     11  C   UNL     1      50.237 -29.885  33.639  1.00  0.00    -0.037 A 
+ATOM     12  C   UNL     1      51.017 -29.729  32.471  1.00  0.00     0.008 A 
+ATOM     13  C   UNL     1      48.948 -30.428  33.490  1.00  0.00     0.008 A 
+ATOM     14  C   UNL     1      50.532 -30.097  31.213  1.00  0.00     0.046 A 
+ATOM     15  C   UNL     1      48.462 -30.797  32.231  1.00  0.00     0.046 A 
+ATOM     16  C   UNL     1      49.255 -30.629  31.105  1.00  0.00     0.115 A 
+BRANCH  16  17
+ATOM     17  O   UNL     1      48.739 -31.003  29.901  1.00  0.00    -0.508 OA
+ATOM     18  H   UNL     1      49.389 -30.797  29.210  1.00  0.00     0.293 HD
+ENDBRANCH  16  17
+ENDBRANCH   1  11
+TORSDOF 4
+ENDMDL

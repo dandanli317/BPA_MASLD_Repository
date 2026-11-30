@@ -1,0 +1,17 @@
+{
+  "_note": "PBC-corrected values (image_molecules + C-alpha superposition) from md_50ns.xtc. Previous manuscript values RMSD 8.61 A / RMSF max 45.24 A / Rg 22.14 A were all PBC imaging artifacts.",
+  "trajectory": "results/md_simulation/run/md_50ns.xtc (apo PPARG, 3.07 ns NPT, 308 frames @ 10 ps)",
+  "pbc_fix": "MDTraj image_molecules (equivalent to gmx trjconv -pbc mol)",
+  "rmsd_mean_A": 1.67,
+  "rmsd_std_A": 0.23,
+  "rmsf_mean_A": 0.84,
+  "rmsf_max_A": 2.77,
+  "rmsf_max_residue": 207,
+  "rmsf_core_mean_A": 0.81,
+  "rmsf_core_std_A": 0.37,
+  "rg_mean_A": 19.22,
+  "rg_std_A": 0.08,
+  "old_manuscript_rmsd_mean_A": 8.61,
+  "old_manuscript_rmsf_max_A": 45.24,
+  "old_manuscript_rg_mean_A": 22.14
+}

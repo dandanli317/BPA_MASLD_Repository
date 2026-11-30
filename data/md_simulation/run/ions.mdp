@@ -1,0 +1,14 @@
+; ions.mdp - for ion generation
+integrator  = steep
+emtol       = 1000.0
+emstep      = 0.01
+nsteps      = 5000
+nstlist     = 10
+cutoff-scheme = Verlet
+ns_type     = grid
+rcoulomb    = 1.2
+rvdw        = 1.2
+pbc         = xyz
+coulombtype = PME
+vdwtype     = Cut-off
+constraints = none

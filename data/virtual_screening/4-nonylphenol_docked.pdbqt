@@ -1,0 +1,49 @@
+MODEL 1
+REMARK VINA RESULT:    -4.271      0.000      0.000
+REMARK INTER + INTRA:          -8.375
+REMARK INTER:                  -6.393
+REMARK INTRA:                  -1.982
+REMARK UNBOUND:                -1.982
+REMARK SMILES CCCCCCCCCc1ccc(O)cc1
+REMARK SMILES IDX 7 1 8 2 9 3 10 4 13 5 12 6 15 7 11 8 16 9 14 10 6 12 5 13
+REMARK SMILES IDX 4 14 3 15 2 16 1 17
+REMARK H PARENT 14 11
+ROOT
+ATOM      1  C   UNL     1      53.923 -30.006  35.163  1.00  0.00     0.000 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1      52.805 -30.724  34.404  1.00  0.00     0.005 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1      52.402 -29.951  33.147  1.00  0.00     0.035 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1      50.960 -30.197  32.781  1.00  0.00    -0.048 A 
+ATOM      5  C   UNL     1      48.280 -30.615  32.112  1.00  0.00     0.115 A 
+ATOM      6  C   UNL     1      49.166 -30.163  31.140  1.00  0.00     0.046 A 
+ATOM      7  C   UNL     1      48.711 -30.857  33.410  1.00  0.00     0.046 A 
+ATOM      8  C   UNL     1      50.505 -29.951  31.476  1.00  0.00     0.007 A 
+ATOM      9  C   UNL     1      50.049 -30.647  33.746  1.00  0.00     0.007 A 
+BRANCH   5  10
+ATOM     10  O   UNL     1      46.965 -30.834  31.827  1.00  0.00    -0.508 OA
+ATOM     11  H   UNL     1      46.856 -30.836  30.862  1.00  0.00     0.293 HD
+ENDBRANCH   5  10
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1  12
+ATOM     12  C   UNL     1      53.358 -29.017  36.183  1.00  0.00     0.000 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1      52.085 -29.558  36.837  1.00  0.00     0.000 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1      50.960 -28.521  36.803  1.00  0.00    -0.000 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1      51.137 -27.469  35.705  1.00  0.00    -0.000 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1      49.877 -27.245  34.869  1.00  0.00    -0.003 C 
+ATOM     17  C   UNL     1      50.217 -26.701  33.489  1.00  0.00     0.004 C 
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH   1  12
+TORSDOF 9
+ENDMDL

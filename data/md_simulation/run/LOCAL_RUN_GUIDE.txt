@@ -1,0 +1,93 @@
+================================================================================
+MD Simulation - Local Run Guide (本地运行指南)
+================================================================================
+
+SYSTEM INFO
+-----------
+Protein: Human PPARG LBD (PDB 2PRG, Chain A)
+Force Field: Amber99sb-ildn
+Water: TIP3P
+Ions: 44 Na+, 39 Cl- (0.15M NaCl, neutralized)
+Total atoms: ~43,000
+Box: Dodecahedron
+
+COMPLETED STEPS (已完成步骤)
+----------------------------
+✅ Energy Minimization (em.gro) - converged at step 369
+✅ 100ps NVT Equilibration (nvt_fast.gro) - completed
+⏳ NPT Equilibration - partially done (checkpoint available)
+
+FILES INCLUDED (包含文件)
+-------------------------
+Essential files:
+  topol.top          - System topology
+  npt.tpr            - NPT run input (from NVT output)
+  nvt_fast.gro       - NVT equilibrated structure (starting point for NPT)
+  nvt_fast.cpt       - NVT checkpoint
+  npt.cpt            - NPT checkpoint (partially completed)
+
+Parameter files:
+  em.mdp             - Energy minimization parameters
+  nvt_fast.mdp       - NVT equilibration (optimized for CPU)
+  npt.mdp            - NPT equilibration (1ns, PME)
+  md_10ns_fast.mdp   - 10ns production (Reaction-Field, CPU optimized)
+  md.mdp             - 100ns production (PME, for GPU)
+
+Scripts:
+  run_full_md.sh     - Full pipeline script
+  resume_and_run.sh  - Auto-resume script
+  run_analysis.sh    - Analysis script
+  md_analysis.py     - Python analysis script
+
+LOCAL RUN COMMANDS (本地运行命令)
+=================================
+
+Option 1: Resume NPT from checkpoint, then 10ns production
+----------------------------------------------------------
+# Step 1: Resume NPT (from latest checkpoint)
+gmx mdrun -deffnm npt -nt 4 -v
+
+# Step 2: 10ns production (after NPT completes)
+gmx grompp -f md_10ns_fast.mdp -c npt.gro -t npt.cpt -p topol.top -o md_10ns.tpr -maxwarn 2
+gmx mdrun -deffnm md_10ns -nt 4 -v
+
+# Step 3: Analysis
+echo "Protein" | gmx rms -s md_10ns.tpr -f md_10ns.xtc -o rmsd.xvg
+echo "Protein" | gmx gyrate -s md_10ns.tpr -f md_10ns.xtc -o rg.xvg
+echo "C-alpha" | gmx rmsf -s md_10ns.tpr -f md_10ns.xtc -o rmsf.xvg -res
+
+
+Option 2: Start fresh from NVT output (skip NPT, go directly to production)
+--------------------------------------------------------------------------
+# Use nvt_fast.gro as starting point, skip NPT
+gmx grompp -f md_10ns_fast.mdp -c nvt_fast.gro -t nvt_fast.cpt -p topol.top -o md_10ns.tpr -maxwarn 2
+gmx mdrun -deffnm md_10ns -nt 4 -v
+
+
+Option 3: Full 100ns production (requires GPU)
+----------------------------------------------
+# Edit md.mdp: set nsteps = 50000000 (100ns)
+gmx grompp -f md.mdp -c npt.gro -t npt.cpt -p topol.top -o md_100ns.tpr -maxwarn 2
+gmx mdrun -deffnm md_100ns -nt 4 -v
+
+
+Option 4: One-click with script
+--------------------------------
+bash run_full_md.sh full    # Full pipeline (NPT + 100ns)
+bash run_full_md.sh short   # Quick test (100ps NVT + 1ns production)
+
+
+PERFORMANCE NOTES (性能说明)
+-----------------------------
+md_10ns_fast.mdp uses Reaction-Field electrostatics (faster on CPU)
+md.mdp uses PME electrostatics (more accurate, recommended for GPU)
+
+GPU acceleration:
+  gmx mdrun -deffnm md_10ns -ntmpi 1 -ntomp 8 -gpu_id 0
+
+Estimated times (43,000 atoms):
+  CPU (4 cores):  ~4-5 days for 10ns
+  GPU (RTX 3090): ~5-8 hours for 10ns
+  GPU (A100):     ~2-3 hours for 10ns
+
+================================================================================

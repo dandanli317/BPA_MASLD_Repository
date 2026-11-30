@@ -1,0 +1,250 @@
+{
+  "system": "BPA-PPARG LBD complex (residues 207-477) + BPA",
+  "frames": 5001,
+  "length_ns": 50.0,
+  "backbone_rmsd_A": {
+    "mean": 2.26,
+    "sd": 0.31,
+    "min": 0.01,
+    "max": 3.01
+  },
+  "rg_A": {
+    "mean": 19.28,
+    "sd": 0.15,
+    "min": 18.87,
+    "max": 19.7
+  },
+  "sasa_nm2": {
+    "mean": 144.15,
+    "sd": 2.82,
+    "min": 136.8,
+    "max": 152.03
+  },
+  "rmsf_ca_A_all": {
+    "mean": 1.08,
+    "sd": 0.59,
+    "min": 0.46,
+    "max": 4.14
+  },
+  "rmsf_ca_max_resid": 243,
+  "rmsf_by_region_A": {
+    "H3_281_305": {
+      "mean": 0.82,
+      "max": 1.04
+    },
+    "H5_340_352": {
+      "mean": 0.82,
+      "max": 1.08
+    },
+    "H11_434_448": {
+      "mean": 0.86,
+      "max": 1.01
+    },
+    "H12_462_476": {
+      "mean": 1.6,
+      "max": 2.52
+    }
+  },
+  "ligand_bound_fraction": 0.753,
+  "n_episodes": 81,
+  "ligand_rmsd_A_all_frames": {
+    "mean": 6.56,
+    "sd": 11.26,
+    "min": 0.0,
+    "max": 54.87
+  },
+  "ligand_rmsd_A_bound_frames": {
+    "mean": 3.56,
+    "sd": 7.11,
+    "min": 0.0,
+    "max": 41.57
+  },
+  "ligand_min_distance_A_all_frames": {
+    "mean": 4.8,
+    "sd": 5.56,
+    "min": 1.48,
+    "max": 30.92
+  },
+  "ligand_min_distance_A_bound_frames": {
+    "mean": 2.14,
+    "sd": 0.3,
+    "min": 1.48,
+    "max": 3.93
+  },
+  "hbonds_BPA_protein_bound": {
+    "mean": 1.2,
+    "sd": 1.25,
+    "min": 0.0,
+    "max": 7.0
+  },
+  "ss_fraction_mean": {
+    "helix": 0.595,
+    "sheet": 0.046,
+    "coil": 0.355
+  },
+  "pca_variance_explained": [
+    0.3707,
+    0.0832
+  ],
+  "blocks_10ns_backbone_rmsd_A": [
+    2.12,
+    2.59,
+    2.29,
+    2.13,
+    2.19
+  ],
+  "frame0_contacts_within_5A": [
+    {
+      "resid": 451,
+      "name": "GLN",
+      "min_dist_A": 2.12
+    },
+    {
+      "resid": 448,
+      "name": "GLU",
+      "min_dist_A": 2.32
+    },
+    {
+      "resid": 447,
+      "name": "THR",
+      "min_dist_A": 2.86
+    },
+    {
+      "resid": 444,
+      "name": "GLN",
+      "min_dist_A": 2.95
+    },
+    {
+      "resid": 476,
+      "name": "LEU",
+      "min_dist_A": 3.93
+    },
+    {
+      "resid": 477,
+      "name": "TYR",
+      "min_dist_A": 4.84
+    }
+  ],
+  "top_contact_residues_bound": [
+    {
+      "resid": 252,
+      "name": "MET",
+      "occupancy_bound": 0.385,
+      "mean_min_dist_bound_A": 20.77
+    },
+    {
+      "resid": 280,
+      "name": "ARG",
+      "occupancy_bound": 0.379,
+      "mean_min_dist_bound_A": 18.48
+    },
+    {
+      "resid": 256,
+      "name": "MET",
+      "occupancy_bound": 0.378,
+      "mean_min_dist_bound_A": 22.07
+    },
+    {
+      "resid": 277,
+      "name": "VAL",
+      "occupancy_bound": 0.369,
+      "mean_min_dist_bound_A": 19.04
+    },
+    {
+      "resid": 255,
+      "name": "LEU",
+      "occupancy_bound": 0.364,
+      "mean_min_dist_bound_A": 19.61
+    },
+    {
+      "resid": 259,
+      "name": "GLU",
+      "occupancy_bound": 0.353,
+      "mean_min_dist_bound_A": 20.67
+    },
+    {
+      "resid": 253,
+      "name": "ASN",
+      "occupancy_bound": 0.323,
+      "mean_min_dist_bound_A": 22.91
+    },
+    {
+      "resid": 459,
+      "name": "THR",
+      "occupancy_bound": 0.201,
+      "mean_min_dist_bound_A": 22.09
+    },
+    {
+      "resid": 461,
+      "name": "THR",
+      "occupancy_bound": 0.182,
+      "mean_min_dist_bound_A": 23.15
+    },
+    {
+      "resid": 458,
+      "name": "LYS",
+      "occupancy_bound": 0.18,
+      "mean_min_dist_bound_A": 23.1
+    },
+    {
+      "resid": 460,
+      "name": "GLU",
+      "occupancy_bound": 0.158,
+      "mean_min_dist_bound_A": 20.89
+    },
+    {
+      "resid": 423,
+      "name": "LEU",
+      "occupancy_bound": 0.155,
+      "mean_min_dist_bound_A": 33.85
+    },
+    {
+      "resid": 419,
+      "name": "LEU",
+      "occupancy_bound": 0.152,
+      "mean_min_dist_bound_A": 33.86
+    },
+    {
+      "resid": 207,
+      "name": "GLU",
+      "occupancy_bound": 0.152,
+      "mean_min_dist_bound_A": 39.24
+    },
+    {
+      "resid": 212,
+      "name": "ARG",
+      "occupancy_bound": 0.147,
+      "mean_min_dist_bound_A": 33.89
+    },
+    {
+      "resid": 209,
+      "name": "ALA",
+      "occupancy_bound": 0.14,
+      "mean_min_dist_bound_A": 38.78
+    },
+    {
+      "resid": 208,
+      "name": "SER",
+      "occupancy_bound": 0.135,
+      "mean_min_dist_bound_A": 38.42
+    },
+    {
+      "resid": 457,
+      "name": "LYS",
+      "occupancy_bound": 0.125,
+      "mean_min_dist_bound_A": 22.55
+    },
+    {
+      "resid": 444,
+      "name": "GLN",
+      "occupancy_bound": 0.112,
+      "mean_min_dist_bound_A": 24.55
+    },
+    {
+      "resid": 447,
+      "name": "THR",
+      "occupancy_bound": 0.098,
+      "mean_min_dist_bound_A": 24.29
+    }
+  ]
+}

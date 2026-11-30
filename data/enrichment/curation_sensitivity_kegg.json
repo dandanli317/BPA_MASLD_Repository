@@ -1,0 +1,270 @@
+{
+ "S81": {
+  "n_terms": 235,
+  "n_sig": 139,
+  "top10": [
+   "AGE-RAGE signaling pathway in diabetic complications",
+   "Adipocytokine signaling pathway",
+   "Chemical carcinogenesis",
+   "Fluid shear stress and atherosclerosis",
+   "Insulin resistance",
+   "Lipid and atherosclerosis",
+   "MAPK signaling pathway",
+   "Metabolism of xenobiotics by cytochrome P450",
+   "Non-alcoholic fatty liver disease",
+   "Pathways in cancer"
+  ],
+  "watch": {
+   "Lipid and atherosclerosis": {
+    "rank": 3,
+    "padj": 1.361683462179742e-11,
+    "overlap": "14/215"
+   },
+   "Non-alcoholic fatty liver disease": {
+    "rank": 2,
+    "padj": 6.119418716603952e-12,
+    "overlap": "13/155"
+   },
+   "PPAR signaling pathway": {
+    "rank": 19,
+    "padj": 6.640636122958299e-06,
+    "overlap": "6/74"
+   },
+   "AMPK signaling pathway": {
+    "rank": 20,
+    "padj": 6.640636122958299e-06,
+    "overlap": "7/120"
+   },
+   "TNF signaling pathway": {
+    "rank": 16,
+    "padj": 5.187915355225387e-06,
+    "overlap": "7/112"
+   },
+   "IL-17 signaling pathway": {
+    "rank": 28,
+    "padj": 1.881118878652028e-05,
+    "overlap": "6/94"
+   },
+   "AGE-RAGE signaling pathway in diabetic complications": {
+    "rank": 10,
+    "padj": 1.644592427749165e-07,
+    "overlap": "8/100"
+   },
+   "Adipocytokine signaling pathway": {
+    "rank": 6,
+    "padj": 1.3621516710185092e-08,
+    "overlap": "8/69"
+   },
+   "Insulin resistance": {
+    "rank": 7,
+    "padj": 1.7630271306783515e-08,
+    "overlap": "9/108"
+   },
+   "Metabolism of xenobiotics by cytochrome P450": {
+    "rank": 8,
+    "padj": 2.2520254419179993e-08,
+    "overlap": "8/76"
+   }
+  }
+ },
+ "S45": {
+  "n_terms": 209,
+  "n_sig": 140,
+  "top10": [
+   "AGE-RAGE signaling pathway in diabetic complications",
+   "AMPK signaling pathway",
+   "Adipocytokine signaling pathway",
+   "Cytokine-cytokine receptor interaction",
+   "Influenza A",
+   "Insulin resistance",
+   "Lipid and atherosclerosis",
+   "MAPK signaling pathway",
+   "Non-alcoholic fatty liver disease",
+   "Pathways in cancer"
+  ],
+  "watch": {
+   "Lipid and atherosclerosis": {
+    "rank": 2,
+    "padj": 1.0011385589188841e-13,
+    "overlap": "13/215"
+   },
+   "Non-alcoholic fatty liver disease": {
+    "rank": 1,
+    "padj": 1.0011385589188841e-13,
+    "overlap": "12/155"
+   },
+   "PPAR signaling pathway": {
+    "rank": 11,
+    "padj": 2.879966106111603e-07,
+    "overlap": "6/74"
+   },
+   "AMPK signaling pathway": {
+    "rank": 10,
+    "padj": 1.8419286336892517e-07,
+    "overlap": "7/120"
+   },
+   "TNF signaling pathway": {
+    "rank": 18,
+    "padj": 2.132872924936604e-06,
+    "overlap": "6/112"
+   },
+   "IL-17 signaling pathway": {
+    "rank": 31,
+    "padj": 1.4622084215191552e-05,
+    "overlap": "5/94"
+   },
+   "AGE-RAGE signaling pathway in diabetic complications": {
+    "rank": 7,
+    "padj": 1.62269123174373e-09,
+    "overlap": "8/100"
+   },
+   "Adipocytokine signaling pathway": {
+    "rank": 5,
+    "padj": 1.0742446450261759e-10,
+    "overlap": "8/69"
+   },
+   "Insulin resistance": {
+    "rank": 4,
+    "padj": 1.0742446450261759e-10,
+    "overlap": "9/108"
+   },
+   "Metabolism of xenobiotics by cytochrome P450": {
+    "rank": 185,
+    "padj": 0.1780587721598148,
+    "overlap": "1/76"
+   }
+  }
+ },
+ "S44": {
+  "n_terms": 209,
+  "n_sig": 141,
+  "top10": [
+   "AGE-RAGE signaling pathway in diabetic complications",
+   "AMPK signaling pathway",
+   "Adipocytokine signaling pathway",
+   "Cytokine-cytokine receptor interaction",
+   "Influenza A",
+   "Insulin resistance",
+   "Lipid and atherosclerosis",
+   "MAPK signaling pathway",
+   "Non-alcoholic fatty liver disease",
+   "Pathways in cancer"
+  ],
+  "watch": {
+   "Lipid and atherosclerosis": {
+    "rank": 2,
+    "padj": 2.849038411712344e-12,
+    "overlap": "12/215"
+   },
+   "Non-alcoholic fatty liver disease": {
+    "rank": 1,
+    "padj": 1.0845887938251045e-13,
+    "overlap": "12/155"
+   },
+   "PPAR signaling pathway": {
+    "rank": 11,
+    "padj": 2.503257064875876e-07,
+    "overlap": "6/74"
+   },
+   "AMPK signaling pathway": {
+    "rank": 10,
+    "padj": 1.563122019799803e-07,
+    "overlap": "7/120"
+   },
+   "TNF signaling pathway": {
+    "rank": 17,
+    "padj": 1.966137080758987e-06,
+    "overlap": "6/112"
+   },
+   "IL-17 signaling pathway": {
+    "rank": 28,
+    "padj": 1.44434050699261e-05,
+    "overlap": "5/94"
+   },
+   "AGE-RAGE signaling pathway in diabetic complications": {
+    "rank": 6,
+    "padj": 1.5629666110534811e-09,
+    "overlap": "8/100"
+   },
+   "Adipocytokine signaling pathway": {
+    "rank": 5,
+    "padj": 8.856665136959241e-11,
+    "overlap": "8/69"
+   },
+   "Insulin resistance": {
+    "rank": 4,
+    "padj": 8.795171454796228e-11,
+    "overlap": "9/108"
+   },
+   "Metabolism of xenobiotics by cytochrome P450": {
+    "rank": 183,
+    "padj": 0.1763268348674705,
+    "overlap": "1/76"
+   }
+  }
+ },
+ "S19": {
+  "n_terms": 170,
+  "n_sig": 112,
+  "top10": [
+   "AGE-RAGE signaling pathway in diabetic complications",
+   "AMPK signaling pathway",
+   "Epstein-Barr virus infection",
+   "Fluid shear stress and atherosclerosis",
+   "Hepatitis B",
+   "Hepatitis C",
+   "Lipid and atherosclerosis",
+   "Measles",
+   "Non-alcoholic fatty liver disease",
+   "Tuberculosis"
+  ],
+  "watch": {
+   "Lipid and atherosclerosis": {
+    "rank": 1,
+    "padj": 2.040015730326129e-15,
+    "overlap": "11/215"
+   },
+   "Non-alcoholic fatty liver disease": {
+    "rank": 2,
+    "padj": 5.859520442430682e-13,
+    "overlap": "9/155"
+   },
+   "PPAR signaling pathway": {
+    "rank": 24,
+    "padj": 4.544381436584305e-06,
+    "overlap": "4/74"
+   },
+   "AMPK signaling pathway": {
+    "rank": 3,
+    "padj": 6.306564032185061e-10,
+    "overlap": "7/120"
+   },
+   "TNF signaling pathway": {
+    "rank": 14,
+    "padj": 6.230113576228771e-07,
+    "overlap": "5/112"
+   },
+   "IL-17 signaling pathway": {
+    "rank": 28,
+    "padj": 1.020016170458677e-05,
+    "overlap": "4/94"
+   },
+   "AGE-RAGE signaling pathway in diabetic complications": {
+    "rank": 4,
+    "padj": 1.4680936290831878e-08,
+    "overlap": "6/100"
+   },
+   "Adipocytokine signaling pathway": {
+    "rank": 23,
+    "padj": 3.573491913682869e-06,
+    "overlap": "4/69"
+   },
+   "Insulin resistance": {
+    "rank": 13,
+    "padj": 5.987029144109762e-07,
+    "overlap": "5/108"
+   },
+   "Metabolism of xenobiotics by cytochrome P450": null
+  }
+ }
+}

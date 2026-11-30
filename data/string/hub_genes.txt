@@ -1,0 +1,22 @@
+# Hub genes ranked by degree (STRING PPI network, combined_score >= 0.4)
+# Total nodes: 18, Total edges: 124
+# Generated from STRING v12.0 API (real-time)
+
+1	AKT1	degree=17	betweenness=3.649711	closeness=1.000000
+2	PPARA	degree=17	betweenness=3.649711	closeness=1.000000
+3	PPARG	degree=17	betweenness=3.649711	closeness=1.000000
+4	ADIPOQ	degree=16	betweenness=2.813167	closeness=0.944444
+5	SREBF1	degree=16	betweenness=2.927056	closeness=0.944444
+6	TNF	degree=16	betweenness=2.463600	closeness=0.944444
+7	IL1B	degree=15	betweenness=1.521140	closeness=0.894737
+8	IL6	degree=15	betweenness=1.521140	closeness=0.894737
+9	TP53	degree=15	betweenness=1.893723	closeness=0.894737
+10	BCL2	degree=14	betweenness=1.579040	closeness=0.850000
+11	CASP3	degree=13	betweenness=0.392929	closeness=0.809524
+12	FASN	degree=12	betweenness=0.799242	closeness=0.772727
+13	NFE2L2	degree=12	betweenness=0.090909	closeness=0.772727
+14	SCD	degree=12	betweenness=1.094877	closeness=0.772727
+15	CRP	degree=11	betweenness=0.302020	closeness=0.739130
+16	SOD2	degree=11	betweenness=0.000000	closeness=0.739130
+17	ACACA	degree=10	betweenness=0.327020	closeness=0.708333
+18	GCK	degree=9	betweenness=0.325000	closeness=0.680000
