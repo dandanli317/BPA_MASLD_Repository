@@ -1,0 +1,78 @@
+Gene set,Pathway,Rank,Adj. P,Overlap,Sig.
+81 (CTD intersection),Pathways in cancer,1,3.97e-13,21/531,yes
+81 (CTD intersection),Non-alcoholic fatty liver disease,2,6.12e-12,13/155,yes
+81 (CTD intersection),Lipid and atherosclerosis,3,1.36e-11,14/215,yes
+81 (CTD intersection),Chemical carcinogenesis,4,1.10e-08,12/239,yes
+81 (CTD intersection),Fluid shear stress and atherosclerosis,5,1.10e-08,10/139,yes
+81 (CTD intersection),Adipocytokine signaling pathway,6,1.36e-08,8/69,yes
+81 (CTD intersection),Insulin resistance,7,1.76e-08,9/108,yes
+81 (CTD intersection),Metabolism of xenobiotics by cytochrome P450,8,2.25e-08,8/76,yes
+81 (CTD intersection),MAPK signaling pathway,9,6.09e-08,12/294,yes
+81 (CTD intersection),AGE-RAGE signaling pathway in diabetic complications,10,1.64e-07,8/100,yes
+81 (CTD intersection),Amoebiasis,11,1.75e-07,8/102,yes
+81 (CTD intersection),Drug metabolism,12,2.53e-07,8/108,yes
+81 (CTD intersection),Hepatocellular carcinoma,13,4.72e-07,9/168,yes
+81 (CTD intersection),Cytokine-cytokine receptor interaction,14,4.86e-07,11/295,yes
+81 (CTD intersection),Diabetic cardiomyopathy,15,2.08e-06,9/203,yes
+81 (CTD intersection),PPAR signaling pathway,19,6.64e-06,6/74,yes
+81 (CTD intersection),AMPK signaling pathway,20,6.64e-06,7/120,yes
+81 (CTD intersection),TNF signaling pathway,16,5.19e-06,7/112,yes
+81 (CTD intersection),IL-17 signaling pathway,28,1.88e-05,6/94,yes
+45 (>= 1 mechanistic study),Non-alcoholic fatty liver disease,1,1.00e-13,12/155,yes
+45 (>= 1 mechanistic study),Lipid and atherosclerosis,2,1.00e-13,13/215,yes
+45 (>= 1 mechanistic study),Pathways in cancer,3,2.18e-11,15/531,yes
+45 (>= 1 mechanistic study),Insulin resistance,4,1.07e-10,9/108,yes
+45 (>= 1 mechanistic study),Adipocytokine signaling pathway,5,1.07e-10,8/69,yes
+45 (>= 1 mechanistic study),MAPK signaling pathway,6,1.30e-09,11/294,yes
+45 (>= 1 mechanistic study),AGE-RAGE signaling pathway in diabetic complications,7,1.62e-09,8/100,yes
+45 (>= 1 mechanistic study),Cytokine-cytokine receptor interaction,8,2.21e-08,10/295,yes
+45 (>= 1 mechanistic study),Influenza A,9,9.70e-08,8/172,yes
+45 (>= 1 mechanistic study),AMPK signaling pathway,10,1.84e-07,7/120,yes
+45 (>= 1 mechanistic study),PPAR signaling pathway,11,2.88e-07,6/74,yes
+45 (>= 1 mechanistic study),Leishmaniasis,12,3.36e-07,6/77,yes
+45 (>= 1 mechanistic study),Type I diabetes mellitus,13,6.66e-07,5/43,yes
+45 (>= 1 mechanistic study),Type II diabetes mellitus,14,8.76e-07,5/46,yes
+45 (>= 1 mechanistic study),Amoebiasis,15,1.37e-06,6/102,yes
+45 (>= 1 mechanistic study),TNF signaling pathway,18,2.13e-06,6/112,yes
+45 (>= 1 mechanistic study),IL-17 signaling pathway,31,1.46e-05,5/94,yes
+45 (>= 1 mechanistic study),Metabolism of xenobiotics by cytochrome P450,185,1.78e-01,1/76,no
+45 (>= 1 mechanistic study),Chemical carcinogenesis,24,8.56e-06,7/239,yes
+44 (represented in STRING),Non-alcoholic fatty liver disease,1,1.08e-13,12/155,yes
+44 (represented in STRING),Lipid and atherosclerosis,2,2.85e-12,12/215,yes
+44 (represented in STRING),Pathways in cancer,3,1.49e-11,15/531,yes
+44 (represented in STRING),Insulin resistance,4,8.80e-11,9/108,yes
+44 (represented in STRING),Adipocytokine signaling pathway,5,8.86e-11,8/69,yes
+44 (represented in STRING),AGE-RAGE signaling pathway in diabetic complications,6,1.56e-09,8/100,yes
+44 (represented in STRING),MAPK signaling pathway,7,1.74e-08,10/294,yes
+44 (represented in STRING),Cytokine-cytokine receptor interaction,8,1.74e-08,10/295,yes
+44 (represented in STRING),Influenza A,9,8.03e-08,8/172,yes
+44 (represented in STRING),AMPK signaling pathway,10,1.56e-07,7/120,yes
+44 (represented in STRING),PPAR signaling pathway,11,2.50e-07,6/74,yes
+44 (represented in STRING),Leishmaniasis,12,2.92e-07,6/77,yes
+44 (represented in STRING),Type I diabetes mellitus,13,5.93e-07,5/43,yes
+44 (represented in STRING),Type II diabetes mellitus,14,7.80e-07,5/46,yes
+44 (represented in STRING),Longevity regulating pathway,15,1.27e-06,6/102,yes
+44 (represented in STRING),TNF signaling pathway,17,1.97e-06,6/112,yes
+44 (represented in STRING),IL-17 signaling pathway,28,1.44e-05,5/94,yes
+44 (represented in STRING),Metabolism of xenobiotics by cytochrome P450,183,1.76e-01,1/76,no
+44 (represented in STRING),Chemical carcinogenesis,22,7.96e-06,7/239,yes
+19 (curated),Lipid and atherosclerosis,1,2.04e-15,11/215,yes
+19 (curated),Non-alcoholic fatty liver disease,2,5.86e-13,9/155,yes
+19 (curated),AMPK signaling pathway,3,6.31e-10,7/120,yes
+19 (curated),AGE-RAGE signaling pathway in diabetic complications,4,1.47e-08,6/100,yes
+19 (curated),Fluid shear stress and atherosclerosis,5,7.21e-08,6/139,yes
+19 (curated),Measles,6,7.21e-08,6/139,yes
+19 (curated),Hepatitis C,7,1.29e-07,6/157,yes
+19 (curated),Hepatitis B,8,1.36e-07,6/162,yes
+19 (curated),Tuberculosis,9,2.27e-07,6/180,yes
+19 (curated),Epstein-Barr virus infection,10,4.07e-07,6/202,yes
+19 (curated),Longevity regulating pathway,11,5.31e-07,5/102,yes
+19 (curated),Human cytomegalovirus infection,12,5.99e-07,6/225,yes
+19 (curated),Insulin resistance,13,5.99e-07,5/108,yes
+19 (curated),TNF signaling pathway,14,6.23e-07,5/112,yes
+19 (curated),Toxoplasmosis,15,6.23e-07,5/112,yes
+19 (curated),PPAR signaling pathway,24,4.54e-06,4/74,yes
+19 (curated),IL-17 signaling pathway,28,1.02e-05,4/94,yes
+19 (curated),Adipocytokine signaling pathway,23,3.57e-06,4/69,yes
+19 (curated),Pathways in cancer,21,2.76e-06,7/531,yes
+19 (curated),Chemical carcinogenesis,77,3.13e-03,3/239,yes

@@ -49,7 +49,7 @@ MUST_BE_PRESENT = [
     "1.4 \u00d7 10\u207b\u2076",
     "three of the ten top-ranked terms",
     "rank 23 vs. 19", "rank 13 vs. 16",
-    "leaves it within about 4 ns",
+    "leaves it within 3.0 ns",
     "used only as an apo reference for local structural rigidity",
     "on the H11 face (residues 434\u2013448)",
     "of which 9 are polar (50 %), 7 are hydrophobic, and 2 fall into neither class",
@@ -59,7 +59,7 @@ MUST_BE_PRESENT = [
     "TP53 (Log\u2082FC = +0.32",
     "control-to-case ratio (1:20.6)",
     "third most significantly enriched pathway in the curated set",
-    "with a mixed inflammatory picture (TNF up, IL6 down)",
+    "neither recording BPA exposure",
     "the larger and histologically better-characterized cohort",
     "Because that test is uninformative in this setting",
 ]

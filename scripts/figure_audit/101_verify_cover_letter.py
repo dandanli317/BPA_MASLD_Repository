@@ -49,7 +49,7 @@ for bad in ("100 ps", "2.20 ± 0.29", "persistent geometric contact",
     ok = ok and not present
 
 print("\n2. numbers in the letter must match the manuscript/supplement")
-FOR = ["−6.04", "3.0 ns", "8.6 %", "66.6 %", "24.7 %", "0.86 Å", "1.7 kcal/mol",
+FOR = ["−6.04", "3.0 ns", "8.6 %", "66.6 %", "24.7 %", "0.86 Å", "1.73 kcal/mol",
        "n = 216", "n = 78", "Thr447", "Glu448", "H11", "H3/Ω-loop"]
 for tok in FOR:
     in_letter = tok in CL
@@ -65,11 +65,11 @@ supp_figs = len(re.findall(r"<h2>Figure (S\d+)\.", SUPP))
 print("   references: letter says 34      actual %d   %s" % (refs, "OK" if refs == 34 and "34 references" in CL else "CHECK"))
 print("   main figures: 6                 actual %d" % mans)
 print("   supplementary tables: 10        actual %d" % supp_tabs)
-print("   supplementary figures: 5        actual %d" % supp_figs)
-ok = ok and "34 references" in CL and "6 main figures" in CL and supp_tabs == 10 and supp_figs == 5
+print("   supplementary figures: 6        actual %d" % supp_figs)
+ok = ok and "34 references" in CL and "6 main figures" in CL and supp_tabs == 10 and supp_figs == 6
 
 print("\n4. journal, title and placeholders")
-print("   journal named            : %s" % ("Chemico-Biological Interactions" in CL))
+print("   journal named            : %s" % ("Computational Toxicology" in CL))
 print("   title matches manuscript : %s" %
       (re.search(r"<h1>(.*?)</h1>", MAN, re.S).group(1).strip()[:80] in CL.replace("\n", " ")))
 for ph in ("[Date]", "[Author Name]", "[Department / Institution]", "[Email]"):
@@ -82,7 +82,7 @@ newer = os.path.getmtime(dx) >= os.path.getmtime(md)
 with zipfile.ZipFile(dx) as z:
     xml = z.read("word/document.xml").decode("utf-8", "replace")
 plain = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", xml))
-probe = "occupies that docked site only during the first 3.0 ns"
+probe = "occupies it only during the first 3.0 ns"
 print("   docx rebuilt after md    : %s" % newer)
 print("   50 ns sentence in docx   : %s" % (probe in plain))
 ok = ok and newer and probe in plain

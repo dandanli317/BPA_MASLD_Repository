@@ -3,14 +3,13 @@
 This is the **project repository** referred to in the Data Availability statement of the
 manuscript:
 
-> *Bisphenol A Docks at the PPARG Cys285/Ω Pocket in a Ligand-Centred Search Box; the H11
-> Sub-Pocket Pose Arises Only from a Mis-Centred Box*
+> *Search-Box Mis-Centring Manufactures a Binding Mode: A Quantified Redocking Threshold for Bisphenol A at PPARG*
 
 It contains every computational script, the data-processing pipelines, the cached source data and
-the analysis results behind Figures 1–6, Figures S1–S5 and Supplementary Tables S1–S10.
+the analysis results behind Figures 1–6, Figures S1–S5 and Supplementary Tables S1–S9.
 
-**Deposit as released:** 1003 files, 1097.2 MB, built 2026-11-26 from the live workspace.
-`MANIFEST.csv` lists every file with its byte size and SHA-256 hash (1001 rows plus itself),
+**Deposit as released:** 1013 files, 1098.9 MB, built 2026-12-16 from the live workspace.
+`MANIFEST.csv` lists every file with its byte size and SHA-256 hash (1012 rows plus itself),
 so a reader can verify exactly which files were analysed.
 
 ---
@@ -73,7 +72,7 @@ BPA_MASLD_Repository/
 | "the GROMACS input files actually used (em.mdp, nvt.mdp, npt.mdp, md.mdp, bpa.itp, complex.top)" | `inputs/md/` |
 | "the label vectors" | `data/transcriptomic_reanalysis/` |
 | "the corrected GSE135251 count matrix" | `data/transcriptomic_reanalysis/GSE135251_counts_corrected.csv` |
-| "the per-gene statistics behind Tables S3, S9 and S10" | `data/supplementary_tables/Table_S3.csv`, `Table_S9.csv`, `Table_S10.csv` |
+| "the per-gene statistics behind Tables S3, S8 and S9" | `data/supplementary_tables/Table_S3.csv`, `Table_S8.csv`, `Table_S9.csv` |
 
 ---
 
@@ -107,29 +106,26 @@ Each script records the software version it expects; `provenance/` captures the 
 
 ---
 
-## 5. Releasing this deposit
+## 5. Where this deposit lives
 
-The manuscript's Data Availability statement names this deposit and reserves three fields that are
-filled in at acceptance:
+The deposit is published as the public GitHub repository
+`https://github.com/dandanli317/BPA_MASLD_Repository` (commit `ea179fd` identifies the version
+described here). No archival DOI has been minted; if the journal requires a persistent
+identifier, one can be created later for this repository and added here and in the
+manuscript's Data Availability statement.
 
-- `[Repository DOI to be inserted on acceptance]`
-- `[Archive URL to be inserted on acceptance]`
-- `[Licence to be inserted on acceptance]`
+Everything in this repository is downloadable from GitHub except one file:
+`raw/md/complex_50ns.xtc` (748.9 MB, 5001 frames, SHA-256
+`010AC2A5D81BC91703E69C260CEC4EB664FE38E4A195065C6C532D69DCEB3778`) exceeds GitHub's 100 MB
+per-file limit and is therefore not hosted there. It is available from the corresponding author on
+request. `MANIFEST.csv` lists it with that hash so the gap is explicit rather than silent.
 
-Release route (decided): a **single Zenodo record** of the complete `BPA_MASLD_Repository_v1.0.0.zip`
-(912.3 MB zipped, 1002 entries), which yields one DOI covering every file and keeps the
-statement true as written. Zenodo allows 50 GB per record, so the 748.9 MB trajectory needs no
-splitting. A GitHub mirror is not used: GitHub rejects individual files above 100 MB, and its
-free Git LFS quota (1 GB storage, 1 GB bandwidth per month) would be exhausted by the trajectory
-alone; GitHub also issues no DOI.
-
----
 
 ## 6. Versioning
 
 | Version | Date | Files | Size | Note |
 |---|---|---|---|---|
-| v1.0.0 | 2026-11-26 | 1003 | 1097.2 MB | Deposit accompanying the submitted manuscript |
+| v1.1.0 | 2026-12-16 | 1013 | 1098.9 MB | Adds the search-box centre sweep (data/docking/box_centre_sweep.*, Supplementary Figure S5) |
 
 ## Re-analysis added in revision (B-class fixes)
 
@@ -145,9 +141,10 @@ where the supporting files live:
 - `data/enrichment/curation_sensitivity_kegg.{csv,json}` is the nested-set enrichment (81, 45,
   44, 19 genes) behind Supplementary Table S1E, showing that the lipid and inflammatory themes
   are already present before functional curation.
-- `data/virtual_screening/vs_sensitivity.{csv,json}` is the seed-convergence analysis behind
-  Supplementary Table S8: 22 of 28 compounds have a seed range <= 1.0 kcal/mol, the converged
-  set spans 1.73 kcal/mol, and the TPSA association quoted in Section 3.9 is computed there.
+- `data/virtual_screening/vs_sensitivity.{csv,json}` is the seed-convergence analysis of the
+  28-analogue screen (the withdrawn virtual-screen table; data retained for transparency):
+  22 of 28 compounds have a seed range <= 1.0 kcal/mol and the converged set spans 1.73 kcal/mol.
+  The screen used the mis-centred search box and is not used in the manuscript.
 - `data/transcriptomic/GSE130970_NAS_kruskal_BH.csv` adds Benjamini-Hochberg control across the
   19 genes to the NAS-stratified Kruskal-Wallis tests.
 - `data/geo_cache/` keeps the two GEO series matrices and the Ensembl mapping used to rebuild the
@@ -177,15 +174,3 @@ the mapping and the reasons.
 |---|---|---|---|
 | `raw/md/complex_50ns.xtc` | 785234688 | 5001 | `010AC2A5D81BC91703E69C260CEC4EB664FE38E4A195065C6C532D69DCEB3778` |
 | `raw/md/complex_50ns.edr` | — | — | `4993CFDF817B69222D9CE0FC28FAC75E9955226E6E381218F6D8B99A6E7A5AC3` |
-
-## 9. GitHub mirror
-
-A browsable mirror of this deposit is available on GitHub at
-`https://github.com/[account]/[repository]`. It contains every file except
-`raw/md/complex_50ns.xtc`: that file is 748.9 MB (785,234,688 bytes, 5001 frames, SHA-256
-`010AC2A5D81BC91703E69C260CEC4EB664FE38E4A195065C6C532D69DCEB3778`) and GitHub refuses any single
-file above 100 MB, so it ships only in the Zenodo record, which is the authoritative version and the
-one cited in the manuscript. `MANIFEST.csv` in both places lists it with that hash; the mirror simply
-does not contain the bytes.
-
-If you need the trajectory, take it from the Zenodo record rather than from the mirror.

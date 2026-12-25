@@ -3,8 +3,7 @@ message: "If you use this deposit, please cite it as below."
 type: software
 title: "BPA-MASLD project repository: computational scripts, pipelines and analysis results"
 abstract: >-
-  Repository accompanying the manuscript "Bisphenol A Docks at the PPARG Cys285/Omega Pocket in a
-  Ligand-Centred Search Box; the H11 Sub-Pocket Pose Arises Only from a Mis-Centred Box". Contains
+  Repository accompanying the manuscript "Search-Box Mis-Centring Manufactures a Binding Mode: A Quantified Redocking Threshold for Bisphenol A at PPARG". Contains
   every computational script, data-processing pipeline, cached source data and analysis result
   behind Figures 1-6, Figures S1-S5 and Supplementary Tables S1-S10.
 authors:
@@ -20,6 +19,7 @@ authors:
   - family-names: "Author"
     given-names: "4"
     affiliation: "Department/Institution, City, Country"
+repository-code: "https://github.com/dandanli317/BPA_MASLD_Repository"
 version: 1.0.0
 date-released: 2026-11-26
 license: MIT
@@ -30,7 +30,3 @@ keywords:
   - molecular docking
   - molecular dynamics
   - transcriptomic re-analysis
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.PLACEHOLDER"
-    description: "Repository DOI, to be inserted on acceptance"
