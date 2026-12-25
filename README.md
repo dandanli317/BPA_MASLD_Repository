@@ -109,8 +109,8 @@ Each script records the software version it expects; `provenance/` captures the 
 ## 5. Where this deposit lives
 
 The deposit is published as the public GitHub repository
-`https://github.com/dandanli317/BPA_MASLD_Repository` (commit `ea179fd` identifies the version
-described here). No archival DOI has been minted; if the journal requires a persistent
+`https://github.com/dandanli317/BPA_MASLD_Repository` (the latest commit on the `main` branch identifies the
+current version). No archival DOI has been minted; if the journal requires a persistent
 identifier, one can be created later for this repository and added here and in the
 manuscript's Data Availability statement.
 
